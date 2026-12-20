@@ -1,0 +1,141 @@
+'use strict';
+const categories=[
+['musicas','Músicas'],['relatos','Relatos de quem conviveu com o Padre Donizetti'],['milagres','Milagres, graças e testemunhos'],['reportagens','Reportagens e entrevistas'],['missas','Missas e eventos solenes'],['filmes','Filmes e documentários'],['espetaculos','Espetáculos'],['fragmentos','Recortes e fragmentos'],['livros','Livros'],['noticias','Notícias impressas']
+].map(([id,name])=>({id,name:name.toLocaleUpperCase('pt-BR'),cover:'assets/'+id+(['livros','noticias'].includes(id)?'.png':'.webp')}));
+const cat=id=>categories.find(c=>c.id===id)||(id==='institucional'?{name:'VÍDEO INSTITUCIONAL',cover:'assets/logo.webp'}:{name:'Sem categoria',cover:'assets/logo.webp'});
+const base=Array.isArray(window.VPD_CATALOG)?window.VPD_CATALOG:[];
+const institutionalFile='assets/video-institucional.mp4';
+function records(){return base.map(r=>{if(r.category!=='institucional')return r;const sources=[{type:'local',url:institutionalFile,label:'Vídeo no site'},...r.sources];if(!sources.some(s=>s.type==='archive'&&archiveId(s.url)))sources.push({type:'archive',pending:true,url:'',label:'Internet Archive'});return {...r,sources}});}
+const institutional=()=>records().find(r=>r.category==='institucional');
+const contactEmail='videotecapadredonizetti@gmail.com';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s??'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+const safeUrl=s=>{try{const u=new URL(s);return u.protocol==='https:'?u.href:''}catch{return ''}};
+const youtubeId=s=>{try{if(/^[\w-]{11}$/.test(s))return s;const u=new URL(s);if(u.hostname==='youtu.be')return /^[\w-]{11}$/.test(u.pathname.slice(1))?u.pathname.slice(1):'';if(['youtube.com','www.youtube.com','m.youtube.com','www.youtube-nocookie.com'].includes(u.hostname)){const id=u.searchParams.get('v')||u.pathname.match(/^\/(?:embed|shorts|live)\/([\w-]{11})/)?.[1];return /^[\w-]{11}$/.test(id||'')?id:''}}catch{}return ''};
+const archiveId=s=>{try{const u=new URL(s);if(['archive.org','www.archive.org'].includes(u.hostname)){const id=u.pathname.match(/^\/(?:details|embed)\/([\w.-]+)/)?.[1];return id||''}}catch{}return ''};
+const label=s=>s.type==='local'?'Videoteca Padre Donizetti — Neste site':s.type==='youtube'?'Videoteca Padre Donizetti — YouTube':s.type==='archive'?'Videoteca Padre Donizetti — Internet Archive':s.type==='original'?(s.label==='Outra fonte indicada'?'Outra fonte de origem':'Fonte de origem'):(s.label||'Outra fonte');
+const sourceRank=s=>({local:-1,original:0,youtube:1,archive:2,other:3}[s.type]??4);
+function orderedSources(r){return r.sources.map((s,i)=>({s,i})).sort((a,b)=>sourceRank(a.s)-sourceRank(b.s)||a.i-b.i);}
+function sourceButtonContent(s){
+  const brand=['local','youtube','archive'].includes(s.type);
+  const platform=s.type==='local'?'Neste site':s.type==='youtube'?'YouTube':'Internet Archive';
+  return '<span class="source-icon" aria-hidden="true">'+(s.type==='archive'?'▤':'▶')+'</span><span class="source-title">'+esc(brand?'Videoteca Padre Donizetti':label(s))+'</span>'+(brand?'<span class="source-platform">'+platform+'</span>':'');
+}
+const sourceUrl=s=>s.type==='local'&&s.url===institutionalFile?institutionalFile:safeUrl(s.url);
+const externalLabel=s=>s.type==='local'?'Abrir vídeo diretamente':s.type==='youtube'?'Abrir vídeo no YouTube':s.type==='archive'?'Abrir vídeo no Archive':s.type==='original'?'Visitar página de origem':'Abrir em nova aba';
+const sourceType=s=>({local:'local',youtube:'yt',archive:'archive',original:'original'}[s.type]||'other');
+const demoNote=()=>!base.length?'<div class="notice">Não foi possível carregar os dados do acervo.</div>':'';
+const adorn='<div class="ornament" aria-hidden="true"><span class="ornament-art"></span></div>';
+const route=(path,params={})=>'#'+path+(Object.keys(params).length?'?'+new URLSearchParams(params):'');
+const readRoute=()=>{const raw=location.hash.slice(1)||'inicio';const at=raw.indexOf('?');return {path:at<0?raw:raw.slice(0,at),params:new URLSearchParams(at<0?'':raw.slice(at+1))}};
+function recordList(arr){return arr.length?'<div class="list">'+arr.map(r=>'<a class="record" href="#registro/'+encodeURIComponent(r.code)+'"><img loading="lazy" alt="" src="'+esc(cat(r.category).cover)+'"><div><div class="code">'+esc(r.code)+(r.demo?' · DEMONSTRAÇÃO':'')+'</div><h3>'+esc(r.title)+'</h3><div class="meta">'+esc(cat(r.category).name)+(r.date?' · '+esc(r.date)+(r.demo?' (exemplo)':''):'')+'</div></div><span class="open">Consultar registro</span></a>').join('')+'</div>':'<div class="empty"><h3>Nenhum registro encontrado</h3><p>Tente outras palavras ou altere os filtros.</p><a class="small-link" href="#acervo">Ver todo o acervo</a></div>'}
+function crumbs(items){return '<div class="breadcrumbs"><a href="#inicio">Início</a>'+items.map(x=>'<span aria-hidden="true">/</span>'+(x.href?'<a href="'+esc(x.href)+'">'+esc(x.name)+'</a>':'<span>'+esc(x.name)+'</span>')).join('')+'</div>'}
+function institutionalSection(){const r=institutional();return r?'<div class="detail institution"><section aria-label="Vídeo institucional">'+player(r)+'</section><article class="panel"><span class="code">'+esc(r.code)+'</span><h2 style="margin-top:10px">'+esc(r.title)+'</h2><p>Conheça o propósito do acervo e a importância de preservar a memória audiovisual do Padre Donizetti.</p><a class="btn secondary" href="#registro/'+esc(r.code)+'">Consultar ficha do vídeo</a></article></div>':''}
+function codeQuery(q){
+  const match=norm(q).trim().match(/^vpd\s*(\d+)$/);
+  if(!match)return null;
+  const digits=match[1];
+  return {prefix:'VPD'+digits,exact:'VPD'+digits.padStart(6,'0'),abbreviated:digits.length<6};
+}
+function findRecords(q='',category='',sort='original'){
+  const code=codeQuery(q);
+  const words=norm(q).trim().split(/\s+/).filter(Boolean);
+  const list=records().filter(r=>{
+    if(category&&r.category!==category)return false;
+    if(code)return r.code===code.exact||(code.abbreviated&&r.code.startsWith(code.prefix));
+    const haystack=norm([r.code,r.title,r.description,r.date,cat(r.category).name].join(' '));
+    return words.every(w=>haystack.includes(w));
+  });
+  const categoryOrder=r=>r.category==='institucional'?categories.length:categories.findIndex(c=>c.id===r.category);
+  if(sort==='titulo')list.sort((a,b)=>a.title.localeCompare(b.title,'pt-BR'));
+  else if(sort==='codigo')list.sort((a,b)=>a.code.localeCompare(b.code));
+  else list.sort((a,b)=>categoryOrder(a)-categoryOrder(b)||(a.position??0)-(b.position??0));
+  if(code?.abbreviated){
+    const exactIndex=list.findIndex(r=>r.code===code.exact);
+    if(exactIndex>0)list.unshift(list.splice(exactIndex,1)[0]);
+  }
+  return list;
+}
+function searchResults(list,q,limit=Infinity){
+  const code=codeQuery(q);
+  if(!code?.abbreviated)return recordList(list.slice(0,limit));
+  const exact=list.find(r=>r.code===code.exact);
+  const similar=list.filter(r=>r.code!==code.exact);
+  if(!list.length)return recordList([]);
+  let html=exact?'<div class="code-match"><h3>Você quis dizer '+esc(code.exact)+'?</h3><p>Código correspondente, completado com zeros à esquerda.</p>'+recordList([exact])+'</div>':'<p class="code-not-found">Nenhum registro encontrado com o código '+esc(code.exact)+'.</p>';
+  if(similar.length&&limit>(exact?1:0))html+='<div class="similar-codes"><h3>Outros códigos que começam com '+esc(code.prefix)+'</h3>'+recordList(similar.slice(0,limit-(exact?1:0)))+'</div>';
+  return html;
+}
+const countText=n=>n+' '+(n===1?'registro encontrado':'registros encontrados');
+function homeSearch(){
+  const q=$('#q').value.trim(),el=$('#home-results');
+  el.hidden=!q;
+  if(!q){el.innerHTML='';return;}
+  const list=findRecords(q);
+  el.innerHTML='<div class="results-head"><p role="status">'+countText(list.length)+'</p>'+(list.length>6?'<a class="small-link" href="'+esc(route('acervo',{q}))+'">Ver todos os resultados</a>':'')+'</div>'+searchResults(list,q,6);
+}
+function updateCatalogSearch(){
+  const q=$('#q').value.trim(),categoria=$('#cat').value,ordem=$('#sort').value;
+  const list=findRecords(q,categoria,ordem);
+  $('#result-count').textContent=countText(list.length);
+  $('#catalog-results').innerHTML=searchResults(list,q);
+  try{history.replaceState(history.state,'',route('acervo',{q,categoria,ordem}));}catch{}
+}
+function go(href){if(location.hash===href)render();else location.hash=href;}
+function institutionalShortcut(){
+  const r=institutional();
+  if(!r)return '';
+  const links=orderedSources(r).map(({s})=>{const url=sourceUrl(s);return url?'<a class="external" href="'+esc(url)+'" target="_blank" rel="noopener noreferrer">'+esc(s.type==='local'?'Abrir vídeo no site':s.type==='youtube'?'Assistir no YouTube':externalLabel(s))+'</a>':s.pending?'<span class="external pending-link">Internet Archive: em preparação</span>':''}).join('');
+  return '<div class="institution-shortcut"><a class="btn intro-video" id="institution-jump" href="'+esc(route('inicio',{secao:'institucional'}))+'"><span class="intro-video-icon" aria-hidden="true">▶</span><span><strong>Conheça a Videoteca</strong><small>Assista ao vídeo institucional</small></span></a><div class="institution-links">'+links+'</div></div>';
+}
+function home(){return '<div class="hero-banner"><img src="assets/banner.webp" alt="Videoteca Padre Donizetti — Memória, História, Fé"></div><div class="shell"><section class="intro"><h1>Catálogo do acervo audiovisual</h1>'+adorn+'<p class="lead">Registros da vida, da obra e da história do Padre Donizetti Tavares de Lima, reunidos e organizados para facilitar a consulta e a pesquisa.</p>'+institutionalShortcut()+'</section>'+demoNote()+'<form id="home-search" class="search-box"><label for="q">Pesquisar no acervo</label><div class="search-row"><div class="search-input-wrap"><input type="search" id="q" placeholder="Título, palavra da descrição, data ou código VPD..." autocomplete="off"></div><button class="btn" type="submit">Pesquisar</button></div></form><section class="section" id="home-results" aria-label="Resultados da pesquisa" hidden></section><section class="section" id="categorias"><div class="section-head"><h2>Explore por categoria</h2><a href="#acervo">Ver catálogo completo</a></div><div class="category-grid">'+categories.map(c=>'<a class="category" href="'+route('acervo',{categoria:c.id})+'"><img src="'+c.cover+'" alt="" loading="lazy"><div class="catbody"><h3>'+esc(c.name)+'</h3><small>'+records().filter(r=>r.category===c.id).length+' '+(records().filter(r=>r.category===c.id).length===1?'registro':'registros')+'</small></div></a>').join('')+'</div></section><section class="section" id="institucional"><div class="section-head"><h2>Conheça a Videoteca</h2></div>'+institutionalSection()+'</section></div>'}
+function catalog(params){const q=params.get('q')||'',category=params.get('categoria')||'',sort=params.get('ordem')||'original';const list=findRecords(q,category,sort),backHref=route('inicio',{secao:'categorias'});return '<div class="shell"><div class="page-head"><div class="detail-nav">'+crumbs(category?[{name:'Acervo',href:'#acervo'},{name:cat(category).name}]:[{name:'Acervo'}])+'<a class="back-top" href="'+esc(backHref)+'">Voltar às categorias</a></div><h1>'+esc(category?cat(category).name:'Catálogo geral')+'</h1><p class="meta" style="margin-top:10px">Consulte os registros por categoria, título, descrição, data original ou código.</p></div>'+demoNote()+'<form class="search-box filters" id="filters"><div class="filter-field"><label for="q">Pesquisar</label><div class="search-input-wrap"><input id="q" type="search" placeholder="Título, descrição, data ou código" value="'+esc(q)+'"></div></div><div class="filter-field"><label for="cat">Categoria</label><select id="cat"><option value="">Todas as categorias</option>'+categories.map(c=>'<option value="'+c.id+'" '+(category===c.id?'selected':'')+'>'+esc(c.name)+'</option>').join('')+'</select></div><div class="filter-field"><label for="sort">Ordenação</label><select id="sort"><option value="original" '+(sort==='original'?'selected':'')+'>Ordem das playlists</option><option value="titulo" '+(sort==='titulo'?'selected':'')+'>Título (A–Z)</option><option value="codigo" '+(sort==='codigo'?'selected':'')+'>Código VPD</option></select></div><button class="btn" type="submit">Filtrar</button></form><div class="results-head"><p id="result-count" role="status">'+countText(list.length)+'</p><a class="small-link" href="#acervo">Limpar filtros</a></div><section class="section" id="catalog-results" aria-label="Resultados da pesquisa">'+searchResults(list,q)+'</section><div class="section"><a class="btn secondary" href="'+esc(backHref)+'">Voltar às categorias</a></div></div>'}
+function idle(r,msg){return '<div class="idle"><span class="play" aria-hidden="true">▶</span><strong>'+esc(r.sources.length?'Videoteca Padre Donizetti':'Registro histórico preservado')+'</strong><p>'+esc(msg||(r.sources.length?'Selecione uma fonte abaixo para reproduzir o vídeo.':'Nenhuma fonte de reprodução disponível no momento. A documentação continua acessível.'))+'</p></div>'}
+function descriptionHtml(desc){return esc(desc||'Descrição não informada.').replace(/https:\/\/[^\s<>"']+/g,match=>{const linked=match.replace(/\*{2,}[.,;]?$/,'');const suffix=match.slice(linked.length);const raw=linked.replace(/&amp;/g,'&');const u=safeUrl(raw);return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener noreferrer">'+linked+'</a>'+suffix:match})}
+function player(r){const institutional=r.category==='institucional';return '<div id="player-frame" class="player-frame"><div id="screen" class="screen" aria-live="polite">'+idle(r)+'</div><div id="player-tools" class="player-tools" hidden><span id="fullscreen-status" class="fullscreen-status" role="status"></span><button id="fullscreen-toggle" type="button" class="fullscreen-toggle" aria-pressed="false"><span aria-hidden="true">⛶</span> <span id="fullscreen-text">Tela cheia</span></button></div></div>'+(r.sources.length?'<div class="source-heading">Escolha onde assistir</div><div class="sources">'+orderedSources(r).map(({s,i})=>'<div class="source"><button class="'+sourceType(s)+'" data-source="'+i+'" aria-label="'+esc(label(s)+(s.pending?' — em preparação':''))+'" aria-pressed="false"'+(s.pending?' disabled':'')+'>'+sourceButtonContent(s)+'</button>'+(sourceUrl(s)?'<a class="external" href="'+esc(sourceUrl(s))+'" target="_blank" rel="noopener noreferrer">'+esc(externalLabel(s))+'</a>':'<span class="external">'+(s.pending?'Em preparação':'Link externo indisponível')+'</span>')+'</div>').join('')+'</div><p class="source-note" id="player-note">'+(institutional?'O vídeo institucional está disponível diretamente no site. As fontes externas dependem da disponibilidade de cada plataforma.':'A reprodução depende das permissões de cada plataforma. As fontes adicionais são referências indicadas na descrição, ainda não verificadas.')+'</p>':'')}
+function detail(r){const inst=r.category==='institucional',backHref=inst?'#inicio':route('acervo',{categoria:r.category}),backText=inst?'Voltar ao início':'Voltar à categoria';return '<div class="shell"><div class="page-head"><div class="detail-nav">'+crumbs([{name:'Acervo',href:'#acervo'}, {name:cat(r.category).name,href:backHref},{name:r.code}])+'<a class="back-top" href="'+esc(backHref)+'">'+backText+'</a></div><h1>'+esc(r.title)+'</h1><div class="code-row"><span class="code">'+esc(r.code)+'</span><span class="pill">'+esc(cat(r.category).name)+'</span><button class="copy" id="copy-code">Copiar código</button><button class="copy" id="copy-link">Copiar link</button></div></div>'+demoNote()+'<div class="detail"><section aria-label="Reprodução do vídeo">'+player(r)+'</section><article class="panel"><h2>Descrição do registro</h2><div class="description">'+descriptionHtml(r.description)+'</div><hr><div class="meta">Código de referência: <strong>'+esc(r.code)+'</strong></div><div class="meta" style="margin-top:8px">Categoria: '+esc(cat(r.category).name)+'</div></article></div><div class="section"><a class="btn secondary" href="'+(inst?'#inicio':route('acervo',{categoria:r.category}))+'">'+(inst?'Voltar ao início':'Voltar à categoria')+'</a></div></div>'}
+function about(){return '<div class="shell"><div class="page-head">'+crumbs([{name:'Sobre'}])+'<h1>Sobre a Videoteca</h1></div><article class="panel about"><h2>Memória • História • Fé</h2>'+adorn+'<p>A Videoteca Padre Donizetti tem como objetivo reunir e preservar registros audiovisuais relacionados à vida, à obra e à história do Padre Donizetti Tavares de Lima, sacerdote que marcou profundamente a história religiosa de Tambaú – SP e cuja memória permanece viva na devoção de milhares de fiéis.</p><p>O acervo reúne documentários, reportagens, entrevistas, músicas, testemunhos, missas, eventos religiosos, espetáculos, livros e notícias impressas apresentados em vídeo, entre outros registros.</p><p>O catálogo permite consultar cada registro por um código permanente, mantendo o título e a descrição de origem. Quando possível, o visitante poderá assistir ao vídeo na própria página ou acessar as fontes disponíveis.</p><p>O catálogo inicial foi importado da exportação de metadados do próprio canal. A sincronização automática ainda está em preparação. Os registros são reproduzidos pelas plataformas de origem, quando permitido. O vídeo institucional possui também uma cópia própria no site. A disponibilização de cópias depende dos direitos de uso e das condições de cada fonte.</p><a class="btn" href="https://www.youtube.com/@VideotecaPadreDonizetti" target="_blank" rel="noopener noreferrer"><span class="youtube-symbol" aria-hidden="true">▶</span>Visitar a Videoteca no YouTube</a></article></div>'}
+function contact(){
+  return '<div class="shell"><div class="page-head">'+crumbs([{name:'Contato'}])+'<h1>Entre em contato</h1></div><article class="panel about contact-panel"><h2>Contribua com a preservação desta história</h2>'+adorn+'<p>Se você conhece links para materiais disponíveis na internet ou possui vídeos, fotografias, gravações, documentos ou outros registros históricos relacionados ao Padre Donizetti Tavares de Lima, entre em contato com a Videoteca.</p><p>Sua colaboração poderá contribuir para a ampliação do acervo e para a preservação de sua memória audiovisual para as futuras gerações.</p><p>Se possível, informe a origem, a data e o contexto do material.</p><div class="contact-box"><span class="contact-label"><span aria-hidden="true">✉</span> E-mail institucional</span><span class="contact-email">'+contactEmail+'</span><div class="contact-actions"><button class="btn" id="copy-email" type="button">Copiar endereço</button></div><p class="meta">Copie o endereço e utilize o serviço de e-mail de sua preferência.</p></div></article></div>';
+}
+function showPlayerTools(show){const tools=$('#player-tools');if(tools)tools.hidden=!show;}
+function syncExpansion(){
+  const frame=$('#player-frame'),toggle=$('#fullscreen-toggle'),status=$('#fullscreen-status'),label=$('#fullscreen-text');
+  if(!frame||!toggle||!label)return;
+  const expanded=frame.classList.contains('is-expanded'),full=document.fullscreenElement===frame||document.webkitFullscreenElement===frame;
+  toggle.setAttribute('aria-pressed',String(expanded||full));
+  label.textContent=expanded?'Sair da ampliação':full?'Sair da tela cheia':'Tela cheia';
+  if(status)status.textContent=expanded?'Modo ampliado nesta janela':'';
+}
+function resetExpansion(){
+  const frame=$('#player-frame');
+  if(frame?.classList.contains('is-expanded'))frame.classList.remove('is-expanded');
+  document.body?.classList.remove('player-expanded');
+  if(frame&&(document.fullscreenElement===frame||document.webkitFullscreenElement===frame)){
+    try{const exit=document.exitFullscreen||document.webkitExitFullscreen;Promise.resolve(exit?.call(document)).catch(()=>{});}catch{}
+  }
+  syncExpansion();
+}
+async function togglePlayerFullscreen(){
+  const frame=$('#player-frame');
+  if(!frame||!$('#screen')?.querySelector('video,iframe'))return;
+  if(frame.classList.contains('is-expanded')||document.fullscreenElement===frame||document.webkitFullscreenElement===frame){resetExpansion();return;}
+  const request=frame.requestFullscreen||frame.webkitRequestFullscreen;
+  if(request&&document.fullscreenEnabled!==false){
+    try{await Promise.resolve(request.call(frame));syncExpansion();return;}catch{}
+  }
+  // An embedded preview or browser policy may deny the Fullscreen API.
+  // Keep the same media element and enlarge it within the visible viewport.
+  frame.classList.add('is-expanded');document.body.classList.add('player-expanded');syncExpansion();
+}
+document.addEventListener('fullscreenchange',syncExpansion);
+document.addEventListener('webkitfullscreenchange',syncExpansion);
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&$('#player-frame')?.classList.contains('is-expanded')){e.preventDefault();resetExpansion();$('#fullscreen-toggle')?.focus();}});
+let selectedRecord=null;
+function render(){resetExpansion();const {path,params}=readRoute();selectedRecord=null;let html;let nav=path;if(path.startsWith('registro/')){selectedRecord=records().find(r=>r.code===decodeURIComponent(path.slice(9)));html=selectedRecord?detail(selectedRecord):'<div class="shell"><div class="page-head"><h1>Registro não encontrado</h1></div><section class="empty"><a href="#acervo">Ver catálogo</a></section></div>';nav='acervo'}else html=path==='acervo'?catalog(params):path==='sobre'?about():path==='contato'?contact():home();$('#app').innerHTML=html;document.querySelectorAll('[data-nav]').forEach(a=>{a.classList.toggle('active',a.dataset.nav===nav);if(a.dataset.nav===nav)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});document.title=(selectedRecord?selectedRecord.code+' — '+selectedRecord.title:path==='acervo'?'Catálogo geral':path==='sobre'?'Sobre':path==='contato'?'Contato':'Catálogo audiovisual')+' | Videoteca Padre Donizetti';window.scrollTo(0,0);bind();if(path==='inicio'&&['categorias','institucional'].includes(params.get('secao')))requestAnimationFrame(()=>document.getElementById(params.get('secao'))?.scrollIntoView({block:'start'}))}
+function playSource(r,i){const s=r.sources[i];if(!s||s.pending)return;document.querySelectorAll('[data-source]').forEach(b=>{const on=Number(b.dataset.source)===i;b.classList.toggle('selected',on);b.setAttribute('aria-pressed',String(on))});const screen=$('#screen'),note=$('#player-note');resetExpansion();showPlayerTools(false);screen.innerHTML='';if(s.type==='local'&&sourceUrl(s)){const v=document.createElement('video');v.src=institutionalFile;v.controls=true;v.playsInline=true;v.preload='metadata';v.autoplay=true;v.setAttribute('aria-label','Vídeo institucional da Videoteca Padre Donizetti');v.addEventListener('error',()=>{showPlayerTools(false);resetExpansion();screen.innerHTML=idle(r,'Não foi possível carregar o vídeo nesta conexão. Tente abrir o arquivo diretamente ou escolha outra fonte.');note.textContent='Não foi possível reproduzir a cópia do site.'});screen.append(v);showPlayerTools(true);v.play().catch(()=>{});note.textContent='Fonte selecionada: cópia do vídeo institucional hospedada no próprio site, independente do YouTube.';return}if(s.demo){let v=document.createElement('video');v.src='assets/demo.mp4';v.controls=true;v.playsInline=true;v.autoplay=true;v.setAttribute('aria-label','Vídeo de demonstração');screen.append(v);showPlayerTools(true);v.play().catch(()=>{});note.textContent='Demonstração: '+label(s)+' selecionado. O vídeo de teste não provém desta plataforma.';return}let embed='';if(s.type==='youtube'||s.type==='original'){const id=youtubeId(s.url||s.youtubeId||'');if(id)embed='https://www.youtube-nocookie.com/embed/'+id+'?autoplay=1&rel=0'}if(s.type==='archive'||s.type==='original'){const id=archiveId(s.url||'');if(id)embed='https://archive.org/embed/'+encodeURIComponent(id)}if(embed){const frame=document.createElement('iframe');frame.src=embed;frame.title='Reprodutor '+label(s);frame.allow='accelerometer; encrypted-media; picture-in-picture; fullscreen; autoplay';frame.allowFullscreen=true;frame.setAttribute('allowfullscreen','');frame.referrerPolicy='strict-origin-when-cross-origin';screen.append(frame);showPlayerTools(true);note.textContent='Fonte selecionada: '+label(s)+'. A reprodução depende da disponibilidade e das permissões de incorporação.';}else{screen.innerHTML=idle(r,'Esta fonte não tem reprodução incorporada configurada. Use o link externo abaixo do botão.');note.textContent='Fonte selecionada: '+label(s)+'. Acesse a página original para assistir.'}}
+let timer;function toast(msg){const t=$('#toast');t.textContent=msg;t.classList.add('show');clearTimeout(timer);timer=setTimeout(()=>t.classList.remove('show'),2800)}
+async function copy(value){try{await navigator.clipboard.writeText(value);toast('Copiado.')}catch{toast('Não foi possível copiar automaticamente. Copie manualmente: '+value)}}
+function bind(){if($('#fullscreen-toggle'))$('#fullscreen-toggle').onclick=togglePlayerFullscreen;if($('#copy-email'))$('#copy-email').onclick=()=>copy(contactEmail);if($('#institution-jump'))$('#institution-jump').onclick=e=>{if(location.hash===e.currentTarget.getAttribute('href')){e.preventDefault();$('#institucional')?.scrollIntoView({block:'start'})}};if($('#home-search')){$('#q').addEventListener('input',homeSearch);$('#home-search').onsubmit=e=>{e.preventDefault();go(route('acervo',{q:$('#q').value.trim()}))}}if($('#filters')){const filter=()=>{go(route('acervo',{q:$('#q').value.trim(),categoria:$('#cat').value,ordem:$('#sort').value}))};$('#q').addEventListener('input',updateCatalogSearch);$('#filters').onsubmit=e=>{e.preventDefault();filter()};$('#cat').onchange=filter;$('#sort').onchange=filter}const active=selectedRecord||(readRoute().path==='inicio'?institutional():null);if(active){document.querySelectorAll('[data-source]').forEach(b=>b.onclick=()=>playSource(active,Number(b.dataset.source)));if($('#copy-code'))$('#copy-code').onclick=()=>copy(active.code);if($('#copy-link'))$('#copy-link').onclick=()=>copy(location.href)}}
+window.addEventListener('hashchange',render);render();
