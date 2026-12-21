@@ -36,9 +36,19 @@ for(const file of ['app.js','catalogo.js','style.css']){
   const attribute=file.endsWith('.css')?'href':'src';
   html=replaceOnce(html,pattern,`${attribute}="${file}?v=${hash}"`);
 }
-function page({title,description,url,body}){
+// O JSON inline é inerte e escapado: textos do catálogo não podem fechar a tag script.
+function inlineRecord(record){
+  const chars={'<':'\\u003c','>':'\\u003e','&':'\\u0026','\u2028':'\\u2028','\u2029':'\\u2029'};
+  return JSON.stringify(record).replace(/[<>&\u2028\u2029]/g,c=>chars[c]);
+}
+function page({title,description,url,body,record}){
   let result=replaceOnce(html,/<title>[\s\S]*?<\/title>/i,'<title>'+esc(title)+'</title>');
   result=replaceOnce(result,/<meta\s+name="description"\s+content="[^"]*"\s*\/?>/i,'<meta name="description" content="'+esc(description)+'">\n<link rel="canonical" href="'+esc(url)+'">');
+  if(record){
+    // Cada ficha utiliza apenas seus próprios dados, incluídos no HTML.
+    // O catálogo completo continua sendo carregado na página principal.
+    result=replaceOnce(result,/<script\s+defer\s+src="catalogo\.js(?:\?[^"\s]*)?"\s*><\/script>/i,'<script type="application/json" id="vpd-record">'+inlineRecord(record)+'</script>');
+  }
   return replaceOnce(result,/<main id="app"><\/main>/i,'<main id="app">'+body+'</main>');
 }
 function sources(r){
@@ -66,7 +76,7 @@ const pages=records.map(r=>{
   const title=r.code+' — '+r.title+' | Videoteca Padre Donizetti';
   const description=r.code+' · '+categorias[r.category]+' · '+r.title;
   const body='<div class="shell"><div class="page-head"><h1>'+esc(r.title)+'</h1><p class="meta">'+esc(r.code+' · '+categorias[r.category])+(r.date?' · '+esc(r.date):'')+'</p></div><article class="panel"><p>Registro do acervo audiovisual da Videoteca Padre Donizetti.</p>'+sources(r)+'<p><a href="/#acervo">Consultar o catálogo</a></p></article></div>';
-  return {dir:recordPath(r.code),html:page({title,description,url:site+recordPath(r.code),body})};
+  return {dir:recordPath(r.code),html:page({title,description,url:site+recordPath(r.code),body,record:r})};
 });
 const urls=[site,...pages.map(p=>site+p.dir)];
 const sitemap='<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+urls.map(url=>'  <url><loc>'+esc(url)+'</loc></url>').join('\n')+'\n</urlset>\n';
