@@ -3636,7 +3636,7 @@ window.VPD_CATALOG = [
   },
   {
     "code": "VPD000186",
-    "youtubeId": "i7UQUTd7LF0",
+    "youtubeId": "ySeAizkCdy4",
     "category": "institucional",
     "position": 0,
     "title": "Videoteca Padre Donizetti | O tempo passou. A fé permanece. — Vídeo Institucional",
@@ -3645,7 +3645,7 @@ window.VPD_CATALOG = [
       {
         "type": "youtube",
         "label": "YouTube",
-        "url": "https://www.youtube.com/watch?v=i7UQUTd7LF0"
+        "url": "https://www.youtube.com/watch?v=ySeAizkCdy4"
       },
       {
         "type": "archive",
