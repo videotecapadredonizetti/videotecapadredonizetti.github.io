@@ -16,6 +16,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=khiPKtyQOFg"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000001"
       }
     ]
   },
