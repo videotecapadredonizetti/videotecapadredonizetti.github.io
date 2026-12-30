@@ -41,6 +41,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=P-3vy-MpHg4"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000002"
       }
     ]
   },
@@ -61,6 +66,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=nAdZf6HvYj8&t=3s"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000003"
       }
     ]
   },
@@ -76,6 +86,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=ArwbqSWwN4s"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000004"
       }
     ]
   },
@@ -96,6 +111,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=qScRI20YuCU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000005"
       }
     ]
   },
@@ -111,6 +131,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=moN6Nd-rZ4U"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000006"
       }
     ]
   },
@@ -126,6 +151,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=dnmUlzbQoa4"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000007"
       }
     ]
   },
@@ -141,6 +171,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=EL2VV56Ehhg"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000008"
       }
     ]
   },
@@ -156,6 +191,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=a2lSnhSndSo"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000009"
       }
     ]
   },
@@ -171,6 +211,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=q50VlMPPUOg"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000010"
       }
     ]
   },
@@ -186,6 +231,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=UZZIybPXjO8"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000011"
       }
     ]
   },
@@ -206,6 +256,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=orMt2BEsOMU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000012"
       }
     ]
   },
@@ -226,6 +281,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=kJS_0e4murM"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000013"
       }
     ]
   },
@@ -246,6 +306,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://soundcloud.com/walgra/padre-donizette-santo?utm_source=soundcloud&utm_campaign=wtshare&utm_medium=Facebook&utm_content=https%3A%2F%2Fsoundcloud.com%2Fwalgra%2Fpadre-donizette-santo&utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawWGc3JleHRuA2FlbQIxMQBwZG9mBWJyaWQRMUJORjd6U1hUajhWN2FVZmlzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfSqpT33EPUUPpF49pVzqmzmanZ-VzTvJiSSBrxTAP6Hz3etBW__bebvK04Xo_aem_p6LX6QbTNPHOUcIgjvUM2w"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000014"
       }
     ]
   },
@@ -261,6 +326,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=OX5lDG12B3Y"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000015"
       }
     ]
   },
@@ -281,6 +351,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=Pr1wm3jUTWU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000016"
       }
     ]
   },
@@ -301,6 +376,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=CTGlgWO7TH8"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000017"
       }
     ]
   },
@@ -321,6 +401,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=k5HYU-0h7JA"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000018"
       }
     ]
   },
@@ -341,6 +426,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=S9GBHanoJFU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000019"
       }
     ]
   },
@@ -361,6 +451,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://web.facebook.com/reel/1961036510780211"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000020"
       }
     ]
   },
@@ -381,6 +476,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/watch/?v=2548699515158574"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000021"
       }
     ]
   },
@@ -401,6 +501,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=vRRfSRzKcLI"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000022"
       }
     ]
   },
@@ -421,6 +526,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=3DxFPufTgeU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000023"
       }
     ]
   },
@@ -441,6 +551,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=PsbDrq-x6EY"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000024"
       }
     ]
   },
@@ -461,6 +576,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://web.facebook.com/reel/904247233337308"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000025"
       }
     ]
   },
@@ -481,6 +601,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=vnBxJYzHlyY"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000026"
       }
     ]
   },
@@ -501,6 +626,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://web.facebook.com/reel/1325734721194221"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000027"
       }
     ]
   },
@@ -521,6 +651,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://web.facebook.com/reel/429125779122575"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000028"
       }
     ]
   },
@@ -541,6 +676,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=LngUW2V8qko"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000029"
       }
     ]
   },
@@ -561,6 +701,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/p/CtAMTQLKXas"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000030"
       }
     ]
   },
@@ -581,6 +726,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=Cb46K1J0BTM"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000031"
       }
     ]
   },
@@ -601,6 +751,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=B2oHIKb21nY&list=RD1TLZrEcyV2U&index=3"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000032"
       }
     ]
   },
@@ -621,6 +776,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=o9Vph59fZ0w&list=RD1TLZrEcyV2U&index=8"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000033"
       }
     ]
   },
@@ -636,6 +796,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=0MVcLe96kGU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000034"
       }
     ]
   },
@@ -656,6 +821,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=ycNhkVIyOPA"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000035"
       }
     ]
   },
@@ -676,6 +846,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=gyH_rXEoZAE"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000036"
       }
     ]
   },
@@ -696,6 +871,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=1FqMBOMu9SY"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000037"
       }
     ]
   },
@@ -716,6 +896,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=kCoXp2TiktQ"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000038"
       }
     ]
   },
@@ -736,6 +921,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=WR66vggP0MI"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000039"
       }
     ]
   },
@@ -756,6 +946,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=qZbZ1dhqhYE"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000040"
       }
     ]
   },
@@ -776,6 +971,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=-HK6d9sM1-Y"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000041"
       }
     ]
   },
@@ -796,6 +996,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=tl-WX0QF0cQ"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000042"
       }
     ]
   },
@@ -816,6 +1021,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=jVtlzTc6vVk"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000043"
       }
     ]
   },
@@ -836,6 +1046,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=yH_PstNQj0g"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000044"
       }
     ]
   },
@@ -856,6 +1071,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=HrHuz0oF0nk"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000045"
       }
     ]
   },
@@ -876,6 +1096,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=37KPZh1SaII"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000046"
       }
     ]
   },
@@ -896,6 +1121,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=zu-NTFOOj5o"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000047"
       }
     ]
   },
@@ -916,6 +1146,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=PETrBS9OXFY"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000048"
       }
     ]
   },
@@ -936,6 +1171,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=ICOkFEHDVRg"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000049"
       }
     ]
   },
@@ -956,6 +1196,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=RAMKImuvbos"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000050"
       }
     ]
   },
@@ -976,6 +1221,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=sSBneswnvp8"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000051"
       }
     ]
   },
@@ -996,6 +1246,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=NzM6gXhjkkA"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000052"
       }
     ]
   },
@@ -1016,6 +1271,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=CRepjux3Lq8"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000053"
       }
     ]
   },
@@ -1036,6 +1296,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/881272029689639"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000054"
       }
     ]
   },
@@ -1056,6 +1321,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/1015938546467621"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000055"
       }
     ]
   },
@@ -1076,6 +1346,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/beato.donizetti/reel/ClSAU0qI8sV/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000056"
       }
     ]
   },
@@ -1096,6 +1371,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/beato.donizetti/reel/ClSFYYmoGbx/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000057"
       }
     ]
   },
@@ -1116,6 +1396,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/2739805729563465"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000058"
       }
     ]
   },
@@ -1136,6 +1421,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/1654337565247000"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000059"
       }
     ]
   },
@@ -1156,6 +1446,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=pfxPgv5oUaI"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000060"
       }
     ]
   },
@@ -1176,6 +1471,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=9TavR6Ehbpg"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000061"
       }
     ]
   },
@@ -1196,6 +1496,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=pL7rr5QwEUo"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000062"
       }
     ]
   },
@@ -1216,6 +1521,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=OTDJgmLHBL8"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000063"
       }
     ]
   },
@@ -1236,6 +1546,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/173454894922100"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000064"
       }
     ]
   },
@@ -1256,6 +1571,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/899121980698912"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000065"
       }
     ]
   },
@@ -1276,6 +1596,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/430643482013559"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000066"
       }
     ]
   },
@@ -1296,6 +1621,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/317844366499085"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000067"
       }
     ]
   },
@@ -1316,6 +1646,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/1982066501975022"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000068"
       }
     ]
   },
@@ -1336,6 +1671,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/314575456917471"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000069"
       }
     ]
   },
@@ -1356,6 +1696,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/927020051524257"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000070"
       }
     ]
   },
@@ -1376,6 +1721,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/1311010536026830"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000071"
       }
     ]
   },
@@ -1396,6 +1746,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/624455445535577"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000072"
       }
     ]
   },
@@ -1416,6 +1771,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/453125956217871"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000073"
       }
     ]
   },
@@ -1436,6 +1796,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/2914804068810391"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000074"
       }
     ]
   },
@@ -1456,6 +1821,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/335628904624734"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000075"
       }
     ]
   },
@@ -1476,6 +1846,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/4376998069094952"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000076"
       }
     ]
   },
@@ -1496,6 +1871,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/683749543011294"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000077"
       }
     ]
   },
@@ -1516,6 +1896,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/610764430264052"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000078"
       }
     ]
   },
@@ -1536,6 +1921,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/1247000805766591"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000079"
       }
     ]
   },
@@ -1556,6 +1946,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/4672707682798848"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000080"
       }
     ]
   },
@@ -1576,6 +1971,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/3113461048939485"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000081"
       }
     ]
   },
@@ -1596,6 +1996,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/303236268497017"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000082"
       }
     ]
   },
@@ -1616,6 +2021,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/2083827915132320"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000083"
       }
     ]
   },
@@ -1636,6 +2046,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/254156933555974"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000084"
       }
     ]
   },
@@ -1656,6 +2071,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/813370443391891"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000085"
       }
     ]
   },
@@ -1676,6 +2096,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/666477094576184"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000086"
       }
     ]
   },
@@ -1696,6 +2121,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/662699948149396"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000087"
       }
     ]
   },
@@ -1716,6 +2146,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/5230233213697900"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000088"
       }
     ]
   },
@@ -1736,6 +2171,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/579790803605920"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000089"
       }
     ]
   },
@@ -1756,6 +2196,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/728954195242252"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000090"
       }
     ]
   },
@@ -1776,6 +2221,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/484507200563446"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000091"
       }
     ]
   },
@@ -1796,6 +2246,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/939966520717761"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000092"
       }
     ]
   },
@@ -1816,6 +2271,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/923991518784011"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000093"
       }
     ]
   },
@@ -1836,6 +2296,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/591454083009969"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000094"
       }
     ]
   },
@@ -1856,6 +2321,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/998298031157664"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000095"
       }
     ]
   },
@@ -1876,6 +2346,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/3383645395192544"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000096"
       }
     ]
   },
@@ -1896,6 +2371,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/reel/CtjllEGAswK/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000097"
       }
     ]
   },
@@ -1916,6 +2396,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/330674782648182"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000098"
       }
     ]
   },
@@ -1936,6 +2421,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/195353373655406"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000099"
       }
     ]
   },
@@ -1956,6 +2446,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/737390241784898"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000100"
       }
     ]
   },
@@ -1976,6 +2471,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/1400975737490268"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000101"
       }
     ]
   },
@@ -1996,6 +2496,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=H0-cAQqWZRM"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000102"
       }
     ]
   },
@@ -2016,6 +2521,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/2493222687516613"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000103"
       }
     ]
   },
@@ -2036,6 +2546,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/beato.donizetti/reel/DLSIegiBj9E/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000104"
       }
     ]
   },
@@ -2056,6 +2571,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=KdQov_AQGKI"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000105"
       }
     ]
   },
@@ -2076,6 +2596,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=KdQov_AQGKI"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000106"
       }
     ]
   },
@@ -2096,6 +2621,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=loGFU7X-Qdk"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000107"
       }
     ]
   },
@@ -2116,6 +2646,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=tT5y8_cX8Tc"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000108"
       }
     ]
   },
@@ -2136,6 +2671,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=8OayqwpNKSE"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000109"
       }
     ]
   },
@@ -2156,6 +2696,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=ymBEyPVJn3k"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000110"
       }
     ]
   },
@@ -2176,6 +2721,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=q_R0HfkNA2s"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000111"
       }
     ]
   },
@@ -2196,6 +2746,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=uKDs0IhtsOw"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000112"
       }
     ]
   },
@@ -2216,6 +2771,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=d5KN5NPmtSU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000113"
       }
     ]
   },
@@ -2236,6 +2796,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/2638840/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000114"
       }
     ]
   },
@@ -2256,6 +2821,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/3422828/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000115"
       }
     ]
   },
@@ -2276,6 +2846,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/4270027/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000116"
       }
     ]
   },
@@ -2296,6 +2871,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/5106465/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000117"
       }
     ]
   },
@@ -2316,6 +2896,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/5949922/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000118"
       }
     ]
   },
@@ -2336,6 +2921,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=nJxx1AB4FuY"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000119"
       }
     ]
   },
@@ -2356,6 +2946,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/6817008/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000120"
       }
     ]
   },
@@ -2376,6 +2971,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://g1.globo.com/fantastico/noticia/2019/04/21/fantastico-conta-a-historia-que-deve-levar-a-beatificacao-do-padre-donizetti.ghtml"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000121"
       }
     ]
   },
@@ -2396,6 +2996,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/7698362/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000122"
       }
     ]
   },
@@ -2416,6 +3021,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/1055071951499555"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000123"
       }
     ]
   },
@@ -2436,6 +3046,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=t3SD0xWjo44"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000124"
       }
     ]
   },
@@ -2456,6 +3071,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/10684094/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000125"
       }
     ]
   },
@@ -2476,6 +3096,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/11711895/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000126"
       }
     ]
   },
@@ -2496,6 +3121,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=Ymrz_hKiKU0"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000127"
       }
     ]
   },
@@ -2516,6 +3146,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/12683783/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000128"
       }
     ]
   },
@@ -2536,6 +3171,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=Vz-oy6p6veI&t=1s"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000129"
       }
     ]
   },
@@ -2556,6 +3196,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=G-xW3IY0YBU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000130"
       }
     ]
   },
@@ -2576,6 +3221,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/13702042/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000131"
       }
     ]
   },
@@ -2596,6 +3246,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=phx5aLLbSz0"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000132"
       }
     ]
   },
@@ -2616,6 +3271,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=5HF1c3RhMeI"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000133"
       }
     ]
   },
@@ -2636,6 +3296,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/tambau-homenageia-os-100-anos-da-chegada-de-padre-donizetti-14695612.ghtml"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000134"
       }
     ]
   },
@@ -2656,6 +3321,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/14696903/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000135"
       }
     ]
   },
@@ -2676,6 +3346,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/100-anos-apos-chegada-de-padre-donizetti-a-tambau-legado-de-fe-e-milagres-segue-vivo-14711766.ghtml?utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawWEgQNleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR8XQcU-_UcRbrUwbmmTPpJjDN4jAQJbFB1PL1wuPSMGFio-G6gUoNmTBC58gQ_aem_lEpzMG_XDP-ky3FsntxFBA"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000136"
       }
     ]
   },
@@ -2696,6 +3371,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/fieis-celebram-100-anos-de-devocao-a-padre-donizetti-e-aguardam-canonizacao-14715024.ghtml"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000137"
       }
     ]
   },
@@ -2716,6 +3396,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/relatos-de-gracas-e-milagres-mantem-viva-a-devocao-a-padre-donizetti-apos-100-anos-14715028.ghtml"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000138"
       }
     ]
   },
@@ -2736,6 +3421,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/14719912/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000139"
       }
     ]
   },
@@ -2756,6 +3446,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=blRsZSTSd54"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000140"
       }
     ]
   },
@@ -2776,6 +3471,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=zpYn_G19rzs"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000141"
       }
     ]
   },
@@ -2796,6 +3496,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=GUWdmObTZjg"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000142"
       }
     ]
   },
@@ -2816,6 +3521,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=9r70RDsNLXY"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000143"
       }
     ]
   },
@@ -2836,6 +3546,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=D9MxQekPu0o"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000144"
       }
     ]
   },
@@ -2856,6 +3571,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://web.facebook.com/watch/?v=2810947222634703"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000145"
       }
     ]
   },
@@ -2876,6 +3596,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://globoplay.globo.com/v/15307729/?s=0s"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000146"
       }
     ]
   },
@@ -2891,6 +3616,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=fUQHkoJempI"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000147"
       }
     ]
   },
@@ -2911,6 +3641,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=U9EJwai36CE"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000148"
       }
     ]
   },
@@ -2931,6 +3666,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=82VesRbFGF4"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000149"
       }
     ]
   },
@@ -2951,6 +3691,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=ET_fFZS9IsA"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000150"
       }
     ]
   },
@@ -2971,6 +3716,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=KMX_pdv0oE8"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000151"
       }
     ]
   },
@@ -2991,6 +3741,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/beato.donizetti/reel/CtjrEP3qurs/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000152"
       }
     ]
   },
@@ -3011,6 +3766,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=Rk9oAbutJKo"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000153"
       }
     ]
   },
@@ -3031,6 +3791,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=vPpSNC95o2w"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000154"
       }
     ]
   },
@@ -3051,6 +3816,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=46Q1r9djeYk"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000155"
       }
     ]
   },
@@ -3071,6 +3841,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=sl5yXYNz0NM"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000156"
       }
     ]
   },
@@ -3086,6 +3861,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=U4U4wTvJfyo"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000157"
       }
     ]
   },
@@ -3106,6 +3886,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/p/DgD43wOBZy0/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000158"
       }
     ]
   },
@@ -3126,6 +3911,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/p/DgEERlARQoi/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000159"
       }
     ]
   },
@@ -3146,6 +3936,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/reels/DgGgrE2OKQw/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000160"
       }
     ]
   },
@@ -3166,6 +3961,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=7qf4ADIzj3I"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000161"
       }
     ]
   },
@@ -3181,6 +3981,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=pGh6qKTSSls"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000162"
       }
     ]
   },
@@ -3196,6 +4001,11 @@ window.VPD_CATALOG = [
         "type": "youtube",
         "label": "YouTube",
         "url": "https://www.youtube.com/watch?v=E0tu-h4YBi8"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000163"
       }
     ]
   },
@@ -3216,6 +4026,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=_w4xpx-gYCQ"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000164"
       }
     ]
   },
@@ -3236,6 +4051,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/share/v/1LhcFF3e3s/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000165"
       }
     ]
   },
@@ -3256,6 +4076,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=Oy7YuaNwoNI"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000166"
       }
     ]
   },
@@ -3276,6 +4101,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=NWeqpVunh3M"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000167"
       }
     ]
   },
@@ -3296,6 +4126,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=-C77q6ythw0"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000168"
       }
     ]
   },
@@ -3316,6 +4151,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/share/v/1Czd2evtE3/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000169"
       }
     ]
   },
@@ -3336,6 +4176,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/636628680119620"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000170"
       }
     ]
   },
@@ -3356,6 +4201,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/399501023996322"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000171"
       }
     ]
   },
@@ -3376,6 +4226,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/p/By2MqbtlnJM_4pPLNi9fDdDq_i7dzmE-BJazDs0/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000172"
       }
     ]
   },
@@ -3396,6 +4251,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://web.facebook.com/reel/2487484284867380"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000173"
       }
     ]
   },
@@ -3416,6 +4276,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/566204567401690"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000174"
       }
     ]
   },
@@ -3436,6 +4301,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=7uUMd41JwjY"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000175"
       }
     ]
   },
@@ -3456,6 +4326,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=D-yM-4l0tk4"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000176"
       }
     ]
   },
@@ -3476,6 +4351,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=QhMAfwRudNA"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000177"
       }
     ]
   },
@@ -3496,6 +4376,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/349515266818372"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000178"
       }
     ]
   },
@@ -3516,6 +4401,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.youtube.com/watch?v=6dPppwO5hsQ"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000179"
       }
     ]
   },
@@ -3536,6 +4426,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/beato.donizetti/reel/CfMoys-jrDI/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000180"
       }
     ]
   },
@@ -3556,6 +4451,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/beato.donizetti/reel/CtBtFn3s1Md/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000181"
       }
     ]
   },
@@ -3576,6 +4476,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.facebook.com/reel/1848445765550890"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000182"
       }
     ]
   },
@@ -3596,6 +4501,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/beato.donizetti/reel/C8HrFuoxcPJ/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000183"
       }
     ]
   },
@@ -3616,6 +4526,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/leo_spigareal/reel/DLNsED7xA7R/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000184"
       }
     ]
   },
@@ -3636,6 +4551,11 @@ window.VPD_CATALOG = [
         "type": "original",
         "label": "Fonte original",
         "url": "https://www.instagram.com/p/DZ3F-MXvvSU/"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000185"
       }
     ]
   },
