@@ -54,12 +54,14 @@ function page({title,description,url,body,record}){
 function sources(r){
   const links=[];
   if(r.category==='institucional')links.push('<li><a href="/assets/video-institucional.mp4">Vídeo institucional no site</a></li>');
-  for(const s of r.sources){
+  const rank=s=>({original:0,youtube:1,archive:2}[s?.type]??3);
+  const ordered=r.category==='institucional'?r.sources:[...r.sources].sort((a,b)=>rank(a)-rank(b));
+  for(const s of ordered){
     if(!s||s.pending)continue;
     try{
       const url=new URL(s.url);
       if(url.protocol!=='https:'||url.username||url.password)continue;
-      const label=s.type==='youtube'?'YouTube':s.type==='archive'?'Internet Archive':s.type==='original'?'Fonte de origem':'Fonte adicional';
+      const label=s.type==='youtube'?'YouTube':s.type==='archive'?'Internet Archive':s.type==='original'?'Créditos':'Fonte adicional';
       links.push('<li><a href="'+esc(url.href)+'">'+esc(label)+'</a></li>');
     }catch{}
   }

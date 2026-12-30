@@ -14,7 +14,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=khiPKtyQOFg"
       },
       {
@@ -39,7 +39,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=P-3vy-MpHg4"
       },
       {
@@ -64,7 +64,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=nAdZf6HvYj8&t=3s"
       },
       {
@@ -109,7 +109,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=qScRI20YuCU"
       },
       {
@@ -254,7 +254,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=orMt2BEsOMU"
       },
       {
@@ -279,7 +279,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=kJS_0e4murM"
       },
       {
@@ -304,7 +304,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://soundcloud.com/walgra/padre-donizette-santo?utm_source=soundcloud&utm_campaign=wtshare&utm_medium=Facebook&utm_content=https%3A%2F%2Fsoundcloud.com%2Fwalgra%2Fpadre-donizette-santo&utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawWGc3JleHRuA2FlbQIxMQBwZG9mBWJyaWQRMUJORjd6U1hUajhWN2FVZmlzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEfSqpT33EPUUPpF49pVzqmzmanZ-VzTvJiSSBrxTAP6Hz3etBW__bebvK04Xo_aem_p6LX6QbTNPHOUcIgjvUM2w"
       },
       {
@@ -349,7 +349,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=Pr1wm3jUTWU"
       },
       {
@@ -374,7 +374,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=CTGlgWO7TH8"
       },
       {
@@ -399,7 +399,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=k5HYU-0h7JA"
       },
       {
@@ -424,7 +424,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=S9GBHanoJFU"
       },
       {
@@ -449,7 +449,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://web.facebook.com/reel/1961036510780211"
       },
       {
@@ -474,7 +474,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/watch/?v=2548699515158574"
       },
       {
@@ -499,7 +499,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=vRRfSRzKcLI"
       },
       {
@@ -524,7 +524,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=3DxFPufTgeU"
       },
       {
@@ -549,7 +549,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=PsbDrq-x6EY"
       },
       {
@@ -574,7 +574,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://web.facebook.com/reel/904247233337308"
       },
       {
@@ -599,7 +599,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=vnBxJYzHlyY"
       },
       {
@@ -624,7 +624,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://web.facebook.com/reel/1325734721194221"
       },
       {
@@ -649,7 +649,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://web.facebook.com/reel/429125779122575"
       },
       {
@@ -674,7 +674,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=LngUW2V8qko"
       },
       {
@@ -699,7 +699,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/p/CtAMTQLKXas"
       },
       {
@@ -724,7 +724,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=Cb46K1J0BTM"
       },
       {
@@ -749,7 +749,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=B2oHIKb21nY&list=RD1TLZrEcyV2U&index=3"
       },
       {
@@ -774,7 +774,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=o9Vph59fZ0w&list=RD1TLZrEcyV2U&index=8"
       },
       {
@@ -798,6 +798,11 @@ window.VPD_CATALOG = [
         "url": "https://www.youtube.com/watch?v=0MVcLe96kGU"
       },
       {
+        "type": "original",
+        "label": "Créditos",
+        "url": "https://www.instagram.com/reels/DRsPnntD3V8/"
+      },
+      {
         "type": "archive",
         "label": "Internet Archive",
         "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000034"
@@ -819,7 +824,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=ycNhkVIyOPA"
       },
       {
@@ -844,7 +849,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=gyH_rXEoZAE"
       },
       {
@@ -869,7 +874,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=1FqMBOMu9SY"
       },
       {
@@ -894,7 +899,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=kCoXp2TiktQ"
       },
       {
@@ -919,7 +924,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=WR66vggP0MI"
       },
       {
@@ -944,7 +949,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=qZbZ1dhqhYE"
       },
       {
@@ -969,7 +974,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=-HK6d9sM1-Y"
       },
       {
@@ -994,7 +999,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=tl-WX0QF0cQ"
       },
       {
@@ -1019,7 +1024,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=jVtlzTc6vVk"
       },
       {
@@ -1044,7 +1049,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=yH_PstNQj0g"
       },
       {
@@ -1069,7 +1074,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=HrHuz0oF0nk"
       },
       {
@@ -1094,7 +1099,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=37KPZh1SaII"
       },
       {
@@ -1119,7 +1124,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=zu-NTFOOj5o"
       },
       {
@@ -1144,7 +1149,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=PETrBS9OXFY"
       },
       {
@@ -1169,7 +1174,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=ICOkFEHDVRg"
       },
       {
@@ -1194,7 +1199,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=RAMKImuvbos"
       },
       {
@@ -1219,7 +1224,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=sSBneswnvp8"
       },
       {
@@ -1244,7 +1249,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=NzM6gXhjkkA"
       },
       {
@@ -1269,7 +1274,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=CRepjux3Lq8"
       },
       {
@@ -1294,7 +1299,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/881272029689639"
       },
       {
@@ -1319,7 +1324,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/1015938546467621"
       },
       {
@@ -1344,7 +1349,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/beato.donizetti/reel/ClSAU0qI8sV/"
       },
       {
@@ -1369,7 +1374,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/beato.donizetti/reel/ClSFYYmoGbx/"
       },
       {
@@ -1394,7 +1399,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/2739805729563465"
       },
       {
@@ -1419,7 +1424,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/1654337565247000"
       },
       {
@@ -1444,7 +1449,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=pfxPgv5oUaI"
       },
       {
@@ -1469,7 +1474,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=9TavR6Ehbpg"
       },
       {
@@ -1494,7 +1499,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=pL7rr5QwEUo"
       },
       {
@@ -1519,7 +1524,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=OTDJgmLHBL8"
       },
       {
@@ -1544,7 +1549,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/173454894922100"
       },
       {
@@ -1569,7 +1574,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/899121980698912"
       },
       {
@@ -1594,7 +1599,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/430643482013559"
       },
       {
@@ -1619,7 +1624,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/317844366499085"
       },
       {
@@ -1644,7 +1649,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/1982066501975022"
       },
       {
@@ -1669,7 +1674,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/314575456917471"
       },
       {
@@ -1694,7 +1699,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/927020051524257"
       },
       {
@@ -1719,7 +1724,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/1311010536026830"
       },
       {
@@ -1744,7 +1749,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/624455445535577"
       },
       {
@@ -1769,7 +1774,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/453125956217871"
       },
       {
@@ -1794,7 +1799,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/2914804068810391"
       },
       {
@@ -1819,7 +1824,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/335628904624734"
       },
       {
@@ -1844,7 +1849,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/4376998069094952"
       },
       {
@@ -1869,7 +1874,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/683749543011294"
       },
       {
@@ -1894,7 +1899,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/610764430264052"
       },
       {
@@ -1919,7 +1924,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/1247000805766591"
       },
       {
@@ -1944,7 +1949,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/4672707682798848"
       },
       {
@@ -1969,7 +1974,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/3113461048939485"
       },
       {
@@ -1994,7 +1999,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/303236268497017"
       },
       {
@@ -2019,7 +2024,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/2083827915132320"
       },
       {
@@ -2044,7 +2049,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/254156933555974"
       },
       {
@@ -2069,7 +2074,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/813370443391891"
       },
       {
@@ -2094,7 +2099,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/666477094576184"
       },
       {
@@ -2119,7 +2124,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/662699948149396"
       },
       {
@@ -2144,7 +2149,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/5230233213697900"
       },
       {
@@ -2169,7 +2174,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/579790803605920"
       },
       {
@@ -2194,7 +2199,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/728954195242252"
       },
       {
@@ -2219,7 +2224,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/484507200563446"
       },
       {
@@ -2244,7 +2249,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/939966520717761"
       },
       {
@@ -2269,7 +2274,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/923991518784011"
       },
       {
@@ -2294,7 +2299,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/591454083009969"
       },
       {
@@ -2319,7 +2324,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/998298031157664"
       },
       {
@@ -2344,7 +2349,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/3383645395192544"
       },
       {
@@ -2369,7 +2374,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/reel/CtjllEGAswK/"
       },
       {
@@ -2394,7 +2399,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/330674782648182"
       },
       {
@@ -2419,7 +2424,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/195353373655406"
       },
       {
@@ -2444,7 +2449,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/737390241784898"
       },
       {
@@ -2469,7 +2474,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/1400975737490268"
       },
       {
@@ -2494,7 +2499,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=H0-cAQqWZRM"
       },
       {
@@ -2519,7 +2524,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/2493222687516613"
       },
       {
@@ -2544,7 +2549,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/beato.donizetti/reel/DLSIegiBj9E/"
       },
       {
@@ -2569,7 +2574,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=KdQov_AQGKI"
       },
       {
@@ -2594,7 +2599,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=KdQov_AQGKI"
       },
       {
@@ -2619,7 +2624,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=loGFU7X-Qdk"
       },
       {
@@ -2644,7 +2649,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=tT5y8_cX8Tc"
       },
       {
@@ -2669,7 +2674,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=8OayqwpNKSE"
       },
       {
@@ -2694,7 +2699,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=ymBEyPVJn3k"
       },
       {
@@ -2719,7 +2724,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=q_R0HfkNA2s"
       },
       {
@@ -2744,7 +2749,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=uKDs0IhtsOw"
       },
       {
@@ -2769,7 +2774,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=d5KN5NPmtSU"
       },
       {
@@ -2794,7 +2799,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/2638840/"
       },
       {
@@ -2819,7 +2824,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/3422828/"
       },
       {
@@ -2844,7 +2849,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/4270027/"
       },
       {
@@ -2869,7 +2874,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/5106465/"
       },
       {
@@ -2894,7 +2899,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/5949922/"
       },
       {
@@ -2919,7 +2924,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=nJxx1AB4FuY"
       },
       {
@@ -2944,7 +2949,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/6817008/"
       },
       {
@@ -2969,7 +2974,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://g1.globo.com/fantastico/noticia/2019/04/21/fantastico-conta-a-historia-que-deve-levar-a-beatificacao-do-padre-donizetti.ghtml"
       },
       {
@@ -2994,7 +2999,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/7698362/"
       },
       {
@@ -3019,7 +3024,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/1055071951499555"
       },
       {
@@ -3044,7 +3049,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=t3SD0xWjo44"
       },
       {
@@ -3069,7 +3074,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/10684094/"
       },
       {
@@ -3094,7 +3099,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/11711895/"
       },
       {
@@ -3119,7 +3124,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=Ymrz_hKiKU0"
       },
       {
@@ -3144,7 +3149,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/12683783/"
       },
       {
@@ -3169,7 +3174,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=Vz-oy6p6veI&t=1s"
       },
       {
@@ -3194,7 +3199,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=G-xW3IY0YBU"
       },
       {
@@ -3219,7 +3224,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/13702042/"
       },
       {
@@ -3244,7 +3249,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=phx5aLLbSz0"
       },
       {
@@ -3269,7 +3274,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=5HF1c3RhMeI"
       },
       {
@@ -3294,7 +3299,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/tambau-homenageia-os-100-anos-da-chegada-de-padre-donizetti-14695612.ghtml"
       },
       {
@@ -3319,7 +3324,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/14696903/"
       },
       {
@@ -3344,7 +3349,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/100-anos-apos-chegada-de-padre-donizetti-a-tambau-legado-de-fe-e-milagres-segue-vivo-14711766.ghtml?utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawWEgQNleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR8XQcU-_UcRbrUwbmmTPpJjDN4jAQJbFB1PL1wuPSMGFio-G6gUoNmTBC58gQ_aem_lEpzMG_XDP-ky3FsntxFBA"
       },
       {
@@ -3369,7 +3374,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/fieis-celebram-100-anos-de-devocao-a-padre-donizetti-e-aguardam-canonizacao-14715024.ghtml"
       },
       {
@@ -3394,7 +3399,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/relatos-de-gracas-e-milagres-mantem-viva-a-devocao-a-padre-donizetti-apos-100-anos-14715028.ghtml"
       },
       {
@@ -3419,7 +3424,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/14719912/"
       },
       {
@@ -3444,7 +3449,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=blRsZSTSd54"
       },
       {
@@ -3469,7 +3474,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=zpYn_G19rzs"
       },
       {
@@ -3494,7 +3499,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=GUWdmObTZjg"
       },
       {
@@ -3519,7 +3524,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=9r70RDsNLXY"
       },
       {
@@ -3544,7 +3549,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=D9MxQekPu0o"
       },
       {
@@ -3569,7 +3574,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://web.facebook.com/watch/?v=2810947222634703"
       },
       {
@@ -3594,7 +3599,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://globoplay.globo.com/v/15307729/?s=0s"
       },
       {
@@ -3639,7 +3644,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=U9EJwai36CE"
       },
       {
@@ -3664,7 +3669,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=82VesRbFGF4"
       },
       {
@@ -3689,7 +3694,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=ET_fFZS9IsA"
       },
       {
@@ -3714,7 +3719,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=KMX_pdv0oE8"
       },
       {
@@ -3739,7 +3744,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/beato.donizetti/reel/CtjrEP3qurs/"
       },
       {
@@ -3764,7 +3769,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=Rk9oAbutJKo"
       },
       {
@@ -3789,7 +3794,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=vPpSNC95o2w"
       },
       {
@@ -3814,7 +3819,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=46Q1r9djeYk"
       },
       {
@@ -3839,7 +3844,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=sl5yXYNz0NM"
       },
       {
@@ -3884,7 +3889,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/p/DgD43wOBZy0/"
       },
       {
@@ -3909,7 +3914,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/p/DgEERlARQoi/"
       },
       {
@@ -3934,7 +3939,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/reels/DgGgrE2OKQw/"
       },
       {
@@ -3959,7 +3964,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=7qf4ADIzj3I"
       },
       {
@@ -4024,7 +4029,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=_w4xpx-gYCQ"
       },
       {
@@ -4049,7 +4054,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/share/v/1LhcFF3e3s/"
       },
       {
@@ -4074,7 +4079,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=Oy7YuaNwoNI"
       },
       {
@@ -4099,7 +4104,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=NWeqpVunh3M"
       },
       {
@@ -4124,7 +4129,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=-C77q6ythw0"
       },
       {
@@ -4149,7 +4154,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/share/v/1Czd2evtE3/"
       },
       {
@@ -4174,7 +4179,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/636628680119620"
       },
       {
@@ -4199,7 +4204,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/399501023996322"
       },
       {
@@ -4224,7 +4229,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/p/By2MqbtlnJM_4pPLNi9fDdDq_i7dzmE-BJazDs0/"
       },
       {
@@ -4249,7 +4254,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://web.facebook.com/reel/2487484284867380"
       },
       {
@@ -4274,7 +4279,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/566204567401690"
       },
       {
@@ -4299,7 +4304,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=7uUMd41JwjY"
       },
       {
@@ -4324,7 +4329,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=D-yM-4l0tk4"
       },
       {
@@ -4349,7 +4354,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=QhMAfwRudNA"
       },
       {
@@ -4374,7 +4379,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/349515266818372"
       },
       {
@@ -4399,7 +4404,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.youtube.com/watch?v=6dPppwO5hsQ"
       },
       {
@@ -4424,7 +4429,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/beato.donizetti/reel/CfMoys-jrDI/"
       },
       {
@@ -4449,7 +4454,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/beato.donizetti/reel/CtBtFn3s1Md/"
       },
       {
@@ -4474,7 +4479,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.facebook.com/reel/1848445765550890"
       },
       {
@@ -4499,7 +4504,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/beato.donizetti/reel/C8HrFuoxcPJ/"
       },
       {
@@ -4524,7 +4529,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/leo_spigareal/reel/DLNsED7xA7R/"
       },
       {
@@ -4549,7 +4554,7 @@ window.VPD_CATALOG = [
       },
       {
         "type": "original",
-        "label": "Fonte original",
+        "label": "Créditos",
         "url": "https://www.instagram.com/p/DZ3F-MXvvSU/"
       },
       {
