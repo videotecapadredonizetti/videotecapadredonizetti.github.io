@@ -2638,7 +2638,7 @@ window.VPD_CATALOG = [
     "code": "VPD000108",
     "youtubeId": "tyl0FXxrjX4",
     "category": "reportagens",
-    "position": 1,
+    "position": 2,
     "title": "Série da Canção Nova \"Servos e Servas de Deus\" sobre o Padre Donizetti - Episódio 1/4 (16/06/2010)",
     "description": "A série especial \"Servos e Servas de Deus\", produzida pela TV Canção Nova em 2010, reuniu reportagens para apresentar em detalhes a história de brasileiros com processos de beatificação em andamento.\n\nNome do programa da TV Canção Nova que conduziu esta série: Programa Especial\nApresentadora: Flávia Soares\nContato: programaespecial@cancaonova.com\n\nO Padre Donizetti foi o segundo nome abordado dentro da série \"Servos e Servas de Deus\", cuja reportagem foi aqui dividida em 4 partes.\n\nNÃO ENCONTREI O LINK ORIGINAL DESTA SÉRIE DE REPORTAGENS PARA DIZER COM PRECISÃO QUANDO A REPORTAGEM DO PADRE DONIZETTI FOI TRANSMITIDA PELA TV CANÇÃO NOVA PELA PRIMEIRA VEZ. PORTANTO, ESTOU ME BASEANDO NAS DATAS DE PUBLICAÇÃO FEITAS PELO CANAL \"CADUCNPE\".\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em //2010 no canal do YouTube: https://www.youtube.com/@CaduCNPE\n• Link original do vídeo: https://www.youtube.com/watch?v=tT5y8_cX8Tc\n**************************************************",
     "sources": [
@@ -2663,7 +2663,7 @@ window.VPD_CATALOG = [
     "code": "VPD000109",
     "youtubeId": "iyb6A2SKDtM",
     "category": "reportagens",
-    "position": 2,
+    "position": 3,
     "title": "Série da Canção Nova \"Servos e Servas de Deus\" sobre o Padre Donizetti - Episódio 2/4 (16/06/2010)",
     "description": "A série especial \"Servos e Servas de Deus\", produzida pela TV Canção Nova em 2010, reuniu reportagens para apresentar em detalhes a história de brasileiros com processos de beatificação em andamento.\n\nNome do programa da TV Canção Nova que conduziu esta série: Programa Especial\nApresentadora: Flávia Soares\nContato: programaespecial@cancaonova.com\n\nO Padre Donizetti foi o segundo nome abordado dentro da série \"Servos e Servas de Deus\", cuja reportagem foi aqui dividida em 4 partes.\n\nNÃO ENCONTREI O LINK ORIGINAL DESTA SÉRIE DE REPORTAGENS PARA DIZER COM PRECISÃO QUANDO A REPORTAGEM DO PADRE DONIZETTI FOI TRANSMITIDA PELA TV CANÇÃO NOVA PELA PRIMEIRA VEZ. PORTANTO, ESTOU ME BASEANDO NAS DATAS DE PUBLICAÇÃO FEITAS PELO CANAL \"CADUCNPE\".\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 16/06/2010 no canal do YouTube: https://www.youtube.com/@CaduCNPE\n• Link original do vídeo: https://www.youtube.com/watch?v=8OayqwpNKSE\n**************************************************",
     "sources": [
@@ -2688,7 +2688,7 @@ window.VPD_CATALOG = [
     "code": "VPD000110",
     "youtubeId": "Le8qWSLs09w",
     "category": "reportagens",
-    "position": 3,
+    "position": 4,
     "title": "Série da Canção Nova \"Servos e Servas de Deus\" sobre o Padre Donizetti - Episódio 3/4 (16/06/2010)",
     "description": "A série especial \"Servos e Servas de Deus\", produzida pela TV Canção Nova em 2010, reuniu reportagens para apresentar em detalhes a história de brasileiros com processos de beatificação em andamento.\n\nNome do programa da TV Canção Nova que conduziu esta série: Programa Especial\nApresentadora: Flávia Soares\nContato: programaespecial@cancaonova.com\n\nO Padre Donizetti foi o segundo nome abordado dentro da série \"Servos e Servas de Deus\", cuja reportagem foi aqui dividida em 4 partes.\n\nNÃO ENCONTREI O LINK ORIGINAL DESTA SÉRIE DE REPORTAGENS PARA DIZER COM PRECISÃO QUANDO A REPORTAGEM DO PADRE DONIZETTI FOI TRANSMITIDA PELA TV CANÇÃO NOVA PELA PRIMEIRA VEZ. PORTANTO, ESTOU ME BASEANDO NAS DATAS DE PUBLICAÇÃO FEITAS PELO CANAL \"CADUCNPE\".\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 16/06/2010 no canal do YouTube: https://www.youtube.com/@CaduCNPE\n• Link original do vídeo: https://www.youtube.com/watch?v=ymBEyPVJn3k\n**************************************************",
     "sources": [
@@ -2713,7 +2713,7 @@ window.VPD_CATALOG = [
     "code": "VPD000111",
     "youtubeId": "FLV5QB4rmmQ",
     "category": "reportagens",
-    "position": 4,
+    "position": 5,
     "title": "Série da Canção Nova \"Servos e Servas de Deus\" sobre o Padre Donizetti - Episódio 4/4 (16/06/2010)",
     "description": "A série especial \"Servos e Servas de Deus\", produzida pela TV Canção Nova em 2010, reuniu reportagens para apresentar em detalhes a história de brasileiros com processos de beatificação em andamento.\n\nNome do programa da TV Canção Nova que conduziu esta série: Programa Especial\nApresentadora: Flávia Soares\nContato: programaespecial@cancaonova.com\n\nO Padre Donizetti foi o segundo nome abordado dentro da série \"Servos e Servas de Deus\", cuja reportagem foi aqui dividida em 4 partes.\n\nNÃO ENCONTREI O LINK ORIGINAL DESTA SÉRIE DE REPORTAGENS PARA DIZER COM PRECISÃO QUANDO A REPORTAGEM DO PADRE DONIZETTI FOI TRANSMITIDA PELA TV CANÇÃO NOVA PELA PRIMEIRA VEZ. PORTANTO, ESTOU ME BASEANDO NAS DATAS DE PUBLICAÇÃO FEITAS PELO CANAL \"CADUCNPE\".\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 16/06/2010 no canal do YouTube: https://www.youtube.com/@CaduCNPE\n• Link original do vídeo: https://www.youtube.com/watch?v=q_R0HfkNA2s\n**************************************************",
     "sources": [
@@ -2738,7 +2738,7 @@ window.VPD_CATALOG = [
     "code": "VPD000112",
     "youtubeId": "nia01kKYE14",
     "category": "reportagens",
-    "position": 5,
+    "position": 6,
     "title": "Série da Canção Nova \"Entre o Céu e a Terra\" sobre o Padre Donizetti - Episódio 4 (08/03/2012)",
     "description": "A série especial \"Entre o Céu e a Terra\", produzida pela TV Canção Nova em Março de 2012, apresenta reportagens que abordam caminhos de santidade, fé e testemunho cristão de brasileiros com processos de beatificação em andamento.\n\nEsta série foi apresentada diariamente dentro do programa da Canção Nova \"CN Notícias\".\n\nO Padre Donizetti compôs a quarta reportagem da série \"Entre o Céu e a Terra\", apresentada pelo CN Notícias no dia 08/03/2012.\n\nLink original da quarta reportagem (infelizmente, o vídeo da quarta reportagem foi removido dessa página): https://noticias.cancaonova.com/brasil/padre-do-interior-de-sao-paulo-esta-a-caminho-da-santidade/\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 02/09/2012 no canal do YouTube: https://www.youtube.com/@armandophn2012\n• Link original do vídeo: https://www.youtube.com/watch?v=uKDs0IhtsOw\n**************************************************",
     "sources": [
@@ -2763,7 +2763,7 @@ window.VPD_CATALOG = [
     "code": "VPD000113",
     "youtubeId": "EqQCmxFYGJA",
     "category": "reportagens",
-    "position": 6,
+    "position": 7,
     "title": "Reportagem da \"Rede Aparecida\" sobre a vida e obra do Padre Donizetti (Tambaú - 02/05/2013)",
     "description": "Reportagem apresentada no 3º Bloco do programa \"Deus com a gente\" exibida no dia 02/05/2013 sobre a vida e a obra do Padre Donizetti de Tambaú.\n\nNessa época (em 2013), o programa \"Deus com a gente\" era filmado/produzido pela equipe de TV das Paulinas, mas era exibido na grade da antiga Rede Aparecida (hoje, TV Aparecida).\n\nEra um programa semanal (passava toda 5ª feira a partir das 22:30h e tinha reprise nos domingos às 7h) e era apresentado pelo padre Agnaldo José.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 03/05/2013 no canal do YouTube: https://www.youtube.com/@PaulinasWebTV\n• Link original do vídeo: https://www.youtube.com/watch?v=d5KN5NPmtSU\n**************************************************",
     "sources": [
@@ -2788,7 +2788,7 @@ window.VPD_CATALOG = [
     "code": "VPD000114",
     "youtubeId": "FS5HAdSOQdo",
     "category": "reportagens",
-    "position": 7,
+    "position": 8,
     "title": "Reportagem da \"EPTV\" sobre a 37ª Marcha da Fé (Tambaú - 16/06/2013)",
     "description": "Este vídeo mostra a reportagem apresentada em 17/06/2013 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 37ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 16/06/2013.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/2638840/**************************************************",
     "sources": [
@@ -2813,7 +2813,7 @@ window.VPD_CATALOG = [
     "code": "VPD000115",
     "youtubeId": "jt2NNrsWH1c",
     "category": "reportagens",
-    "position": 8,
+    "position": 9,
     "title": "Reportagem da \"EPTV\" sobre a 38ª Marcha da Fé (Tambaú - 15/06/2014)",
     "description": "Este vídeo mostra a reportagem apresentada em 16/06/2014 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 38ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 15/06/2014.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/3422828/**************************************************",
     "sources": [
@@ -2838,7 +2838,7 @@ window.VPD_CATALOG = [
     "code": "VPD000116",
     "youtubeId": "SK1FEbiHgDA",
     "category": "reportagens",
-    "position": 9,
+    "position": 10,
     "title": "Reportagem da \"EPTV\" sobre a 39ª Marcha da Fé (Tambaú - 21/06/2015)",
     "description": "Este vídeo mostra a reportagem apresentada em 22/06/2015 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 39ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 21/06/2015.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/4270027/**************************************************",
     "sources": [
@@ -2863,7 +2863,7 @@ window.VPD_CATALOG = [
     "code": "VPD000117",
     "youtubeId": "dAgsw9nU8to",
     "category": "reportagens",
-    "position": 10,
+    "position": 11,
     "title": "Reportagem da \"EPTV\" sobre a 40ª Marcha da Fé (Tambaú - 19/06/2016)",
     "description": "Este vídeo mostra a reportagem apresentada em 20/06/2016 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 40ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 19/06/2016.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/5106465/**************************************************",
     "sources": [
@@ -2888,7 +2888,7 @@ window.VPD_CATALOG = [
     "code": "VPD000118",
     "youtubeId": "sffOSftqxYk",
     "category": "reportagens",
-    "position": 11,
+    "position": 12,
     "title": "Reportagem da \"EPTV\" sobre a 41ª Marcha da Fé (Tambaú - 18/06/2017)",
     "description": "Este vídeo mostra a reportagem apresentada em 19/06/2017 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 41ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 18/06/2017.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/5949922/**************************************************",
     "sources": [
@@ -2913,7 +2913,7 @@ window.VPD_CATALOG = [
     "code": "VPD000119",
     "youtubeId": "MYX5eNucimw",
     "category": "reportagens",
-    "position": 12,
+    "position": 13,
     "title": "Reportagem: Missa de ação de graças pelo título de Venerável do Pe. Donizetti (Tambaú - 09/12/2017)",
     "description": "O Padre Donizetti foi declarado Venerável em 10 de outubro de 2017, quando o decreto que reconheceu suas virtudes heroicas foi publicado pelo Vaticano.\n\nA Missa de Ação de Graças pelo título de Venerável do Padre Donizetti aconteceu somente 2 meses depois, no dia 09 de dezembro de 2017 (um sábado), às 9h da manhã.\n\nA celebração foi realizada no Santuário Nossa Senhora Aparecida, em Tambaú - S.P., e foi presidida pelo então bispo diocesano, Dom Antônio Emídio Vilar.\n\nO vídeo acima mostra uma reportagem feita pela \"Rede Século 21\" sobre esta cerimônia solene\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 11/12/2017 no canal do YouTube: https://www.youtube.com/@RedeSeculo21\n• Link original do vídeo: https://www.youtube.com/watch?v=nJxx1AB4FuY\n**************************************************",
     "sources": [
@@ -2938,7 +2938,7 @@ window.VPD_CATALOG = [
     "code": "VPD000120",
     "youtubeId": "Ca-kw9gfyUs",
     "category": "reportagens",
-    "position": 13,
+    "position": 14,
     "title": "Reportagem da \"EPTV\" sobre a 42ª Marcha da Fé (Tambaú - 17/06/2018)",
     "description": "Este vídeo mostra a reportagem apresentada em 18/06/2018 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 42ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 17/06/2018.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/6817008/**************************************************",
     "sources": [
@@ -2963,7 +2963,7 @@ window.VPD_CATALOG = [
     "code": "VPD000121",
     "youtubeId": "i795BlXB7UU",
     "category": "reportagens",
-    "position": 14,
+    "position": 15,
     "title": "Reportagem do \"Fantástico\" sobre a Beatificação do Padre Donizetti (Tambaú - 21/04/2019)",
     "description": "Este vídeo mostra uma reportagem apresentada no programa Fantástico (da TV Globo) do dia 21/04/2019 sobre a Beatificação do Padre Donizetti, uma vez que o Vaticano promulgou no dia 08/04/2019 o decreto que aprovou um milagre atribuído a este sacerdote e, consequentemente, autorizando a sua Beatificação.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 21/04/2019 no site: https://g1.globo.com\n• Link original do vídeo: https://g1.globo.com/fantastico/noticia/2019/04/21/fantastico-conta-a-historia-que-deve-levar-a-beatificacao-do-padre-donizetti.ghtml\n**************************************************",
     "sources": [
@@ -2988,7 +2988,7 @@ window.VPD_CATALOG = [
     "code": "VPD000122",
     "youtubeId": "JjmN1RyxiRg",
     "category": "reportagens",
-    "position": 15,
+    "position": 16,
     "title": "Reportagem da \"EPTV\" sobre a 43ª Marcha da Fé (Tambaú - 16/06/2019)",
     "description": "Este vídeo mostra a reportagem apresentada em 17/06/2019 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 43ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 16/06/2019.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/7698362/**************************************************",
     "sources": [
@@ -3013,7 +3013,7 @@ window.VPD_CATALOG = [
     "code": "VPD000123",
     "youtubeId": "TElSv2lApV4",
     "category": "reportagens",
-    "position": 16,
+    "position": 17,
     "title": "Reportagem da \"TV Canção Nova\" sobre a Beatificação do Padre Donizetti (Tambaú - 29/01/2020)",
     "description": "Este vídeo mostra uma reportagem feita pela TV Canção Nova em homenagem à Beatificação do Padre Donizetti que ocorreu em 23/11/2019.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado em 29/01/2020 da página do Facebook: https://www.facebook.com/santuariodetambau/\n• Link original do vídeo: https://www.facebook.com/reel/1055071951499555 **************************************************",
     "sources": [
@@ -3038,7 +3038,7 @@ window.VPD_CATALOG = [
     "code": "VPD000124",
     "youtubeId": "PnrbuY_YTSw",
     "category": "reportagens",
-    "position": 17,
+    "position": 18,
     "title": "Reportagem da \"Rede Século 21\" sobre a história do Padre Donizetti (Tambaú - 16/06/2020)",
     "description": "Esta reportagem foi transmitida no dia 16/06/2020 no programa Ecclesia (um programa que ocorre todas as terças-feiras, a partir das 20h30, na Rede Século 21).\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 16/06/2020 no canal do YouTube: https://www.youtube.com/@RedeSeculo21\n• Link original do vídeo: https://www.youtube.com/watch?v=t3SD0xWjo44\n**************************************************",
     "sources": [
@@ -3063,7 +3063,7 @@ window.VPD_CATALOG = [
     "code": "VPD000125",
     "youtubeId": "HfQYpCJBCsQ",
     "category": "reportagens",
-    "position": 18,
+    "position": 19,
     "title": "Reportagem da \"EPTV\" sobre a 46ª Marcha da Fé (Tambaú - 19/06/2022)",
     "description": "Este vídeo mostra a reportagem apresentada em 20/06/2022 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 46ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 19/06/2022.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/10684094/**************************************************",
     "sources": [
@@ -3088,7 +3088,7 @@ window.VPD_CATALOG = [
     "code": "VPD000126",
     "youtubeId": "gWfLWpv3DeQ",
     "category": "reportagens",
-    "position": 19,
+    "position": 20,
     "title": "Reportagem da \"EPTV\" sobre a 47ª Marcha da Fé (Tambaú - 18/06/2023)",
     "description": "Este vídeo mostra a reportagem apresentada em 19/06/2023 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 47ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 18/06/2023.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/11711895/**************************************************",
     "sources": [
@@ -3113,7 +3113,7 @@ window.VPD_CATALOG = [
     "code": "VPD000127",
     "youtubeId": "wSBGimiK6lc",
     "category": "reportagens",
-    "position": 20,
+    "position": 21,
     "title": "Reportagem da \"TV Aparecida\" sobre a programação da 48ª Edição da Marcha da Fé (Tambaú - 15/06/2024)",
     "description": "Tambaú - S.P. recebe a 48ª Edição da Marcha da Fé em homenagem ao Padre Donizetti.\n\nEsta reportagem foi exibida no dia 15 de junho de 2024 pelo programa \"Sábado no Santuário\" (da TV Aparecida).\n\nRepórter: Michele Ferreira.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 15/06/2024 no canal do YouTube: https://www.youtube.com/@tvaparecida\n• Link original do vídeo: https://www.youtube.com/watch?v=Ymrz_hKiKU0\n**************************************************",
     "sources": [
@@ -3138,7 +3138,7 @@ window.VPD_CATALOG = [
     "code": "VPD000128",
     "youtubeId": "IvedBHnaORk",
     "category": "reportagens",
-    "position": 21,
+    "position": 22,
     "title": "Reportagem da \"EPTV\" sobre a 48ª Marcha da Fé (Tambaú - 16/06/2024)",
     "description": "Este vídeo mostra a reportagem apresentada em 17/06/2024 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 48ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 16/06/2024.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/12683783/**************************************************",
     "sources": [
@@ -3163,7 +3163,7 @@ window.VPD_CATALOG = [
     "code": "VPD000129",
     "youtubeId": "wpQxPKG9mZo",
     "category": "reportagens",
-    "position": 22,
+    "position": 23,
     "title": "Reportagem da \"Canção Nova\": sacerdote que arrebanhou devotos com seu testemunho de fé (07/07/2024)",
     "description": "O programa Repórter Canção Nova exibiu no dia 07/07/2024 uma matéria sobre o Padre Donizetti intitulada: \"Conheça o sacerdote que arrebanhou devotos com seu testemunho de fé \".\n\nTópicos abordados nessa matéria:\n\n• Os testemunhos emocionantes e milagres que desafiam a ciência.\n\n• O legado deixado pelo sacerdote, considerado pelos peregrinos como o Padre Pio brasileiro.\n\n• O túmulo onde brota água considerada milagrosa.\n\n• A casa do padre preserva os objetos de milagres e os móveis usados pelo beato.\n\n• A marcha da fé, caminhada penitencial em homenagem ao beato de Tambaú.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do canal do YouTube: https://www.youtube.com/@cancaonovaplay\n• Link original do vídeo: https://www.youtube.com/watch?v=Vz-oy6p6veI&t=1s\n**************************************************",
     "sources": [
@@ -3188,7 +3188,7 @@ window.VPD_CATALOG = [
     "code": "VPD000130",
     "youtubeId": "ExRjV-NEvRU",
     "category": "reportagens",
-    "position": 23,
+    "position": 24,
     "title": "Série da Aliança de Misericórdia \"Santidade Brasileira\" sobre o Padre Donizetti - Ep. 5 (27/07/2024)",
     "description": "Este vídeo mostra uma reportagem sobre o Padre Donizetti que foi apresentada no programa \"Parte de Nós\" em 27 de Julho de 2024.\n\nEsta reportagem corresponde ao 5º episódio da série \"Santidade Brasileira\".\n\nEsta série, lançada quinzenalmente pela Aliança de Misericórdia, tm por objetivo apresentar histórias da vida de santos, beatos e candidatos à canonização.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 27/07/2024 no canal do YouTube: https://www.youtube.com/@AliancaMisericordia\n• Link original do vídeo: https://www.youtube.com/watch?v=G-xW3IY0YBU\n**************************************************",
     "sources": [
@@ -3213,7 +3213,7 @@ window.VPD_CATALOG = [
     "code": "VPD000131",
     "youtubeId": "bictQ4Fajgw",
     "category": "reportagens",
-    "position": 24,
+    "position": 25,
     "title": "Reportagem da \"EPTV\" sobre a 49ª Marcha da Fé (Tambaú - 22/06/2025)",
     "description": "Este vídeo mostra a reportagem apresentada em 23/06/2025 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 49ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 22/06/2025.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/13702042/**************************************************",
     "sources": [
@@ -3238,7 +3238,7 @@ window.VPD_CATALOG = [
     "code": "VPD000132",
     "youtubeId": "pXfAw13IN58",
     "category": "reportagens",
-    "position": 25,
+    "position": 26,
     "title": "Entrevista com o professor Fábio Vanini sobre o Padre Donizetti (06/09/2025)",
     "description": "Fábio Vanini nasceu em Campinas - S.P. em 1976. É formado em Biologia pela Unicamp e colabora com os Flos Carmeli nos assuntos de seu interesse pessoal: teoria da evolução, criacionismo, catecismo, história da arte e estética.\n\nNeste vídeo, Fábio apresenta a vida extraordinária do Padre Donizetti, ressaltando sua humildade, dedicação aos pobres e os relatos de milagres que atraem multidões a Tambaú - S.P.\n\nFábio compartilha testemunhos, fatos históricos e também as “virtudes heroicas” atribuídas ao Padre Donizetti pelo Papa Francisco em 2017. Fábio também comenta sobre o milagre atestado em 2019 que elevou o Padre Donizetti ao título de Beato.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 06/09/2025 no canal do YouTube: https://www.youtube.com/@FlosCarmeliVídeos\n• Link original do vídeo: https://www.youtube.com/watch?v=phx5aLLbSz0\n**************************************************",
     "sources": [
@@ -3263,7 +3263,7 @@ window.VPD_CATALOG = [
     "code": "VPD000133",
     "youtubeId": "ue88sL69ek4",
     "category": "reportagens",
-    "position": 26,
+    "position": 27,
     "title": "Entrevista: Braguinha conta em detalhes o milagre que recebeu do Pe. Donizetti em 1955 (12/11/2025)",
     "description": "José Alexandre Braga (conhecido como \"Braguinha\") foi diagnosticado com osteocondite aos 3 anos de idade, fazendo com que ele andasse apenas com ajuda de aparelhos ortopédicos. Os médicos diziam que esta doença é degenerativa e que o futuro de Braguinha é viver em uma cadeira de rodas.\n\nAos 5 anos de idade (em fevereiro de 1955), Braguinha foi levado a Tambaú para receber a benção do Padre Donizetti. Instantaneamente, os aparelhos foram retirados e Braguinha começou a andar.\n\nO milagre do Braguinha está registrado ao vivo no documentário de 1955 intitulado \"O Poder da Fé\": https://www.youtube.com/watch?v=U4U4wTvJfyo\n\nNo vídeo acima, Braguinha conta em detalhes o milagre recebido e também conta um pouco sobre sua vida ao longo desses anos.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 12/11/2025 no canal do YouTube: https://www.youtube.com/@jornalcorreiosudoesteguaxupe\n• Link original do vídeo: https://www.youtube.com/watch?v=5HF1c3RhMeI\n**************************************************",
     "sources": [
@@ -3288,7 +3288,7 @@ window.VPD_CATALOG = [
     "code": "VPD000134",
     "youtubeId": "Wu09OikdhXw",
     "category": "reportagens",
-    "position": 27,
+    "position": 28,
     "title": "Reportagem da \"EPTV 1\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú (12/06/2026)",
     "description": "Este vídeo mostra a reportagem apresentada em 12/06/2026 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú no dia 12/06/1926.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 12/06/2026 no site: https://g1.globo.com/\n• Link original do vídeo: https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/tambau-homenageia-os-100-anos-da-chegada-de-padre-donizetti-14695612.ghtml\n**************************************************",
     "sources": [
@@ -3313,7 +3313,7 @@ window.VPD_CATALOG = [
     "code": "VPD000135",
     "youtubeId": "saZzcX2GMJA",
     "category": "reportagens",
-    "position": 28,
+    "position": 29,
     "title": "Reportagem da \"EPTV 2\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú (12/06/2026)",
     "description": "Este vídeo mostra a reportagem apresentada em 12/06/2026 pelo \"Jornal da EPTV 2ª Edição - São Carlos/Araraquara\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú no dia 12/06/1926.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 12/06/2026 no site: https://globoplay.globo.com/\n• Link original do vídeo: https://globoplay.globo.com/v/14696903/\n**************************************************",
     "sources": [
@@ -3338,7 +3338,7 @@ window.VPD_CATALOG = [
     "code": "VPD000136",
     "youtubeId": "tJZdYsE_gpU",
     "category": "reportagens",
-    "position": 29,
+    "position": 30,
     "title": "Reportagem da \"EPTV 1\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú (18/06/2026)",
     "description": "Este vídeo mostra a reportagem apresentada em 18/06/2026 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú no dia 12/06/1926.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 18/06/2026 no site: https://g1.globo.com/\n• Link original do vídeo: https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/100-anos-apos-chegada-de-padre-donizetti-a-tambau-legado-de-fe-e-milagres-segue-vivo-14711766.ghtml?utm_id=97757_v0_s00_e0_tv2&fbclid=IwY2xjawWEgQNleHRuA2FlbQIxMQBwZG9mBXNydGMGYXBwX2lkEDIyMjAzOTE3ODgyMDA4OTIAAR8XQcU-_UcRbrUwbmmTPpJjDN4jAQJbFB1PL1wuPSMGFio-G6gUoNmTBC58gQ_aem_lEpzMG_XDP-ky3FsntxFBA\n**************************************************",
     "sources": [
@@ -3363,7 +3363,7 @@ window.VPD_CATALOG = [
     "code": "VPD000137",
     "youtubeId": "1GJuiRjYb5I",
     "category": "reportagens",
-    "position": 30,
+    "position": 31,
     "title": "Reportagem #1 da \"EPTV 1\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú (19/06/2026)",
     "description": "Este vídeo mostra a reportagem apresentada em 19/06/2026 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú no dia 12/06/1926.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 19/06/2026 no site: https://g1.globo.com/\n• Link original do vídeo: https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/fieis-celebram-100-anos-de-devocao-a-padre-donizetti-e-aguardam-canonizacao-14715024.ghtml\n**************************************************",
     "sources": [
@@ -3388,7 +3388,7 @@ window.VPD_CATALOG = [
     "code": "VPD000138",
     "youtubeId": "kUr2YokE9q4",
     "category": "reportagens",
-    "position": 31,
+    "position": 32,
     "title": "Reportagem #2 da \"EPTV 1\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú (19/06/2026)",
     "description": "Este vídeo mostra a reportagem apresentada em 19/06/2026 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre os 100 anos da chegada do Padre Donizetti em Tambaú no dia 12/06/1926.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 19/06/2026 no site: https://g1.globo.com/\n• Link original do vídeo: https://g1.globo.com/sp/sao-carlos-regiao/videos-jornal-da-eptv-1-edicao/video/relatos-de-gracas-e-milagres-mantem-viva-a-devocao-a-padre-donizetti-apos-100-anos-14715028.ghtml\n**************************************************",
     "sources": [
@@ -3413,7 +3413,7 @@ window.VPD_CATALOG = [
     "code": "VPD000139",
     "youtubeId": "QGwG1M8zz7A",
     "category": "reportagens",
-    "position": 32,
+    "position": 33,
     "title": "Reportagem da \"EPTV\" (PARTE #1) sobre a 50ª Marcha da Fé (Tambaú - 21/06/2026)",
     "description": "Este vídeo mostra a reportagem apresentada em 22/06/2026 pelo \"Jornal da EPTV 1ª Edição - São Carlos/Araraquara\" sobre a 50ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 21/06/2026.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do site: https://globoplay.globo.com\n• Link original do vídeo: https://globoplay.globo.com/v/14719912/**************************************************",
     "sources": [
@@ -3438,7 +3438,7 @@ window.VPD_CATALOG = [
     "code": "VPD000140",
     "youtubeId": "Cks-bVnJe6I",
     "category": "reportagens",
-    "position": 33,
+    "position": 34,
     "title": "Reportagem da \"EPTV\" (PARTE #2) sobre a 50ª Marcha da Fé (Tambaú - 21/06/2026)",
     "description": "Este vídeo mostra a reportagem transmitida ao vivo pela EPTV durante a 50ª Marcha da Fé que aconteceu na cidade de Tambaú - S.P. no dia 21/06/2026.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi retirado do canal do YouTube: https://www.youtube.com/@oficialeptv\n• Link original do vídeo: https://www.youtube.com/watch?v=blRsZSTSd54\n**************************************************",
     "sources": [
@@ -3463,7 +3463,7 @@ window.VPD_CATALOG = [
     "code": "VPD000141",
     "youtubeId": "nKALiqhnohE",
     "category": "reportagens",
-    "position": 34,
+    "position": 35,
     "title": "Série \"Milagres\" do canal \"A Serviço da Imaculada\" sobre o Padre Donizetti - Episódio 1 (23/10/2026)",
     "description": "A série \"Milagres\" foi produzida pelo canal do YouTube \"A Serviço da Imaculada\", cujo objetivo é documentar, por meio de entrevistas, relatos de pessoas que contribuem para perpetuar a vida, obra e santidade do Padre Donizetti Tavares de Lima de Tambaú.\n\nEntrevistado deste episódio: José Alexandre Braga (conhecido como Braguinha) - Guaxupé - M.G.\nEntrevistador: Vander Lopes\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 23/10/2026 no canal do YouTube: https://www.youtube.com/@aservicodaimaculada\n• Link original do vídeo: https://www.youtube.com/watch?v=zpYn_G19rzs\n**************************************************",
     "sources": [
@@ -3488,7 +3488,7 @@ window.VPD_CATALOG = [
     "code": "VPD000142",
     "youtubeId": "mD6zbQTFX0w",
     "category": "reportagens",
-    "position": 35,
+    "position": 36,
     "title": "Série \"Milagres\" do canal \"A Serviço da Imaculada\" sobre o Padre Donizetti - Episódio 2 (13/11/2026)",
     "description": "A série \"Milagres\" foi produzida pelo canal do YouTube \"A Serviço da Imaculada\", cujo objetivo é documentar, por meio de entrevistas, relatos de pessoas que contribuem para perpetuar a vida, obra e santidade do Padre Donizetti Tavares de Lima de Tambaú.\n\nEntrevistado deste episódio: Francisco Donizetti Sartori (conhecido como Fiquinho) - Tambaú - S.P.\nEntrevistador: Vander Lopes\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 13/11/2026 no canal do YouTube: https://www.youtube.com/@aservicodaimaculada\n• Link original do vídeo: https://www.youtube.com/watch?v=GUWdmObTZjg\n**************************************************",
     "sources": [
@@ -3513,7 +3513,7 @@ window.VPD_CATALOG = [
     "code": "VPD000143",
     "youtubeId": "54zf_qUkGbc",
     "category": "reportagens",
-    "position": 36,
+    "position": 37,
     "title": "Série \"Milagres\" do canal \"A Serviço da Imaculada\" sobre o Padre Donizetti - Episódio 3 (27/11/2026)",
     "description": "A série \"Milagres\" foi produzida pelo canal do YouTube \"A Serviço da Imaculada\", cujo objetivo é documentar, por meio de entrevistas, relatos de pessoas que contribuem para perpetuar a vida, obra e santidade do Padre Donizetti Tavares de Lima de Tambaú.\n\nEntrevistados deste episódio: Margarete Rosilene Arruda de Oliveira e Bruno Henrique Arruda de Oliveira - Casa Branca - S.P.\nEntrevistador: Vander Lopes\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 27/11/2026 no canal do YouTube: https://www.youtube.com/@aservicodaimaculada\n• Link original do vídeo: https://www.youtube.com/watch?v=9r70RDsNLXY\n**************************************************",
     "sources": [
@@ -3538,7 +3538,7 @@ window.VPD_CATALOG = [
     "code": "VPD000144",
     "youtubeId": "5E-5i8UUMnw",
     "category": "reportagens",
-    "position": 37,
+    "position": 38,
     "title": "Série \"Milagres\" do canal \"A Serviço da Imaculada\" sobre o Padre Donizetti - Episódio 4 (04/12/2026)",
     "description": "A série \"Milagres\" foi produzida pelo canal do YouTube \"A Serviço da Imaculada\", cujo objetivo é documentar, por meio de entrevistas, relatos de pessoas que contribuem para perpetuar a vida, obra e santidade do Padre Donizetti Tavares de Lima de Tambaú.\n\nEntrevistado deste episódio: Prof. Luiz Raphael Tonon - Campinas - S.P.\nEntrevistador: Vander Lopes\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 04/12/2026 no canal do YouTube: https://www.youtube.com/@aservicodaimaculada\n• Link original do vídeo: https://www.youtube.com/watch?v=D9MxQekPu0o\n**************************************************",
     "sources": [
@@ -3563,7 +3563,7 @@ window.VPD_CATALOG = [
     "code": "VPD000145",
     "youtubeId": "sv2oe-9W4AQ",
     "category": "reportagens",
-    "position": 38,
+    "position": 39,
     "title": "Prévia do \"Especial Fim de Ano EPTV\": 100 anos da chegada do Pe Donizetti em Tambaú (05/12/2026)",
     "description": "O Especial Fim de Ano EPTV é um programa de auditório com plateia exibido anualmente (em algum dia do mês de dezembro) que reúne apresentações musicais, uma retrospectiva dos principais projetos da emissora ao longo do ano e também anúncios das novidades para o ano seguinte.\n\nO 1º Especial Fim de Ano EPTV no formato de auditório foi exibido em 12/12/2025, enquanto que o 2º Especial Fim de Ano EPTV foi exibido em 06/12/2026 logo após o programa Fantástico da TV Globo.\n\nDe todos os projetos que foram transmitidos pela EPTV ao longo do ano de 2026, a comemoração dos \"100 anos da chegada do Padre Donizetti em Tambaú\" (no dia 12/06/2026) foi um dos projetos selecionados para compor o Especial Fim de Ano EPTV de 2026.\n\nO vídeo acima fala um pouco de como foi a produção desse projeto sobre a chegada do Padre Donizetti e também comenta um pouco sobre o que será mostrado desse projeto no Especial de 2026, que foi transmitido no dia seguinte, 06/12/2026.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 05/12/2026 na página do Facebook: https://web.facebook.com/eptvoficial\n• Link original do vídeo: https://web.facebook.com/watch/?v=2810947222634703\n**************************************************",
     "sources": [
@@ -3588,7 +3588,7 @@ window.VPD_CATALOG = [
     "code": "VPD000146",
     "youtubeId": "O4SSSjT77vQ",
     "category": "reportagens",
-    "position": 39,
+    "position": 40,
     "title": "Reportagem do \"Especial Fim de Ano EPTV\": 100 anos da chegada do Pe Donizetti em Tambaú (06/12/2026)",
     "description": "O Especial Fim de Ano EPTV é um programa de auditório com plateia exibido anualmente (em algum dia do mês de dezembro) que reúne apresentações musicais, uma retrospectiva dos principais projetos da emissora ao longo do ano e também anúncios das novidades para o ano seguinte.\n\nO 1º Especial Fim de Ano EPTV no formato de auditório foi exibido em 12/12/2025, enquanto que o 2º Especial Fim de Ano EPTV foi exibido em 06/12/2026 logo após o programa Fantástico da TV Globo.\n\nDe todos os projetos que foram transmitidos pela EPTV ao longo do ano de 2026, a comemoração dos \"100 anos da chegada do Padre Donizetti em Tambaú\" (no dia 12/06/2026) foi um dos projetos selecionados para compor o Especial Fim de Ano EPTV de 2026.\n\nO vídeo acima mostra apenas o trecho dedicado aos \"100 anos da chegada do Padre Doizetti em Tambaú\" dentro do Especial de 2026.\n\nCaso você tenha interesse em assistir o vídeo completo com todos os assuntos abordados dentro do Especial Fim de Ano EPTV de 2026, basta clicar no link abaixo:\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 06/12/2026 no site: https://globoplay.globo.com/\n• Link original do vídeo: https://globoplay.globo.com/v/15307729/?s=0s\n**************************************************",
     "sources": [
@@ -4581,6 +4581,31 @@ window.VPD_CATALOG = [
         "type": "archive",
         "label": "Internet Archive",
         "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000186"
+      }
+    ]
+  },
+  {
+    "code": "VPD000187",
+    "youtubeId": "75hOBql4UPA",
+    "category": "reportagens",
+    "position": 1,
+    "title": "Reportagem do \"Noticidade\" da Carreata de apoio à Beatificação do Pe Donizetti (Tambaú - 20/02/2000)",
+    "description": "Este vídeo mostra uma reportagem feita pelo antigo telejornal Noticidade (da emissora SBT Regional de Ribeirão Preto) sobre a 1ª Carreata de apoio à Beatificação do Pe. Donizetti que ocorreu no dia 20/02/2000 (domingo) na cidade de Tambaú - S.P.\n\nCom a reabertura do processo de Beatificação do Padre Donizetti em 09/01/2000, a população de Tambaú decidiu organizar uma carreata como forma de demonstração pública de seu apoio à continuidade do processo canônico do vigário milagroso de Tambaú.\n\nA carreata ocorreu no dia 20/02/2000 (domingo), com cerca de 2500 veículos saindo de diferentes bairros de Tambaú (e também de outras cidades) por volta das 15:30h, concentrando-se todos na região da praça Santo Antonio. Por volta das 16:30h, a carreata saiu da praça Santo Antonio e seguiu para a frente do Santuário Nossa Senhora Aparecida.\n\nOs fieis receberam gratuitamente adesivos com os dizeres: \"Eu Apoio a Beatificação do Padre Donizetti\". Todos ali presentes também receberam a benção gravada do Padre Donizetti, em seguida houve uma grande queima de fogos e, por fim, o evento encerrou com uma missa realizada ali mesmo no Santuário.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 18/09/2017 no canal do YouTube: https://www.youtube.com/@TheOlusvieira/\n• Link original do vídeo: https://www.youtube.com/watch?v=H2hlJevWxXU/\n**************************************************",
+    "sources": [
+      {
+        "type": "youtube",
+        "label": "YouTube",
+        "url": "https://www.youtube.com/watch?v=75hOBql4UPA"
+      },
+      {
+        "type": "original",
+        "label": "Créditos",
+        "url": "https://www.youtube.com/watch?v=H2hlJevWxXU"
+      },
+      {
+        "type": "archive",
+        "label": "Internet Archive",
+        "url": "https://archive.org/details/videoteca-padre-donizetti-vpd000187"
       }
     ]
   }
