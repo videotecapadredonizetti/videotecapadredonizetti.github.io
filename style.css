@@ -55,3 +55,22 @@ body.player-expanded{overflow:hidden}
    recortar a maior parte da publicação. O modo de tela cheia continua ativo. */
 .screen.credit-portrait{aspect-ratio:4/5;max-height:min(760px,85vh)}
 .player-frame:fullscreen .screen.credit-portrait,.player-frame.is-expanded .screen.credit-portrait{aspect-ratio:auto;max-height:none}
+
+/* Atalhos de plataforma: as mesmas cores dos botões das fichas individuais. */
+.nav nav{flex-wrap:wrap;justify-content:flex-end;gap:8px 18px;min-width:0;padding:8px 0}
+nav a.channel{white-space:nowrap}
+nav a.channel.platform-youtube,.about-actions .btn.platform-youtube{background:#a93430;color:#fff}
+nav a.channel.platform-archive,.about-actions .btn.platform-archive{background:#244967;color:#fff}
+nav a.channel.platform-youtube,nav a.channel.platform-archive{border:1px solid #ad946c;padding:9px 13px;border-radius:3px}
+nav a.channel:hover{filter:brightness(1.12)}
+.about-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.about-actions .btn{flex:1 1 240px;text-align:center;min-width:0}
+.about-actions .btn.platform-youtube{border-color:#a93430}
+.about-actions .btn.platform-archive{border-color:#244967}
+.archive-symbol{display:inline-grid;place-items:center;width:20px;height:18px;font-size:17px;line-height:1;flex-shrink:0}
+@media(max-width:760px){
+  .nav nav{justify-content:flex-start;gap:6px 14px;padding:0 0 8px}
+  nav a.channel.platform-youtube,nav a.channel.platform-archive{padding:7px 11px}
+  .about-actions{display:grid;grid-template-columns:minmax(0,1fr);gap:10px}
+  .about-actions .btn{padding-inline:12px}
+}
