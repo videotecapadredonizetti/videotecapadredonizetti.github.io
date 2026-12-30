@@ -2134,7 +2134,7 @@ window.VPD_CATALOG = [
     "youtubeId": "jMs0DiqW-oY",
     "category": "milagres",
     "position": 28,
-    "title": "A fé de uma avó ajudou sua neta a se recuprar de um Distúrbio Alimentar (Tambaú - 14/07/2022)",
+    "title": "A fé de uma avó ajudou sua neta a se recuperar de um Distúrbio Alimentar (Tambaú - 14/07/2022)",
     "description": "Maria Estela Morais Baroni, moradora de Pirassununga -S.P., pediu a Nossa Senhora Aparecida e ao Beato Donizetti pela saúde de sua neta Giovana, que sofria de distúrbio alimentar. Giovana, que hoje tem 14 anos, tinha medo de se alimentar e chegou a emagrecer bastante.\n\nDepois de tantas súplicas feitas por sua avó, Giovana se recuperou e hoje se encontra bem, alimentando-se normalmente.\n\n**************************************************\nCRÉDITOS:\n\n• Este vídeo foi publicado em 14/07/2022 na página do Facebook: https://www.facebook.com/santuariodetambau/\n• Link original do vídeo: https://www.facebook.com/reel/5230233213697900\n**************************************************",
     "sources": [
       {
